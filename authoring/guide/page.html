@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src blob:; base-uri 'none'; object-src 'none'">
+<title>威海·青屿湾 · 水域手记</title>
+<style>
+:root{--ink:#133a36;--sea:#00665a;--milk:#f7f5ee;--muted:#526761;--line:#d4dcd2;--sun:#edac49;--paper:#fffef9}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--milk);font:15px/1.64 "Microsoft YaHei UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+button,input,select{font:inherit;color:inherit;accent-color:var(--sea)}button{background:none;border:none;cursor:pointer;padding:0}button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid #e8803c;outline-offset:3px}
+nav,.line,.controls,header,.pair,.facts,#tabs,.title,.br,.heading{display:flex;align-items:center}
+nav,header,.line,.br,.title,.heading{justify-content:space-between}
+.wrap{max-width:1410px;padding:0 clamp(15px,4vw,68px);margin:auto}
+header{height:75px;gap:24px}.brand{display:flex;align-items:center;gap:10px;font:700 23px/1.25 "STZhongsong","SimSun",serif;white-space:nowrap}.brand svg{width:35px;height:44px}.brand small{font:11px/1.2 Georgia;letter-spacing:.22em;color:var(--muted);display:block;margin-top:5px}
+nav{gap:32px;height:100%}nav button{height:100%;font-weight:600;border-bottom:3px solid transparent;white-space:nowrap}nav button[aria-current],nav button:hover{color:var(--sea);border-color:var(--sea)}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:1.3}h1,h2{font-family:"STZhongsong","SimSun","Songti SC",serif}h1{font-size:clamp(38px,4vw,65px);letter-spacing:.04em}h2{font-size:30px}h3{font-size:18px}small,.sub{font-size:13px;color:var(--muted)}
+.hero{position:relative;background:#103f41;color:white;border-radius:23px;overflow:hidden;min-height:232px;display:flex;align-items:center}.hero img{position:absolute;inset:0;object-fit:cover;width:100%;height:100%;object-position:50% 49%}.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#092f32 0%,rgba(12,50,47,.92) 22%,rgba(17,50,50,.02) 69%)}.cap{position:relative;z-index:2;padding:28px 3.7%}.over{font:600 12px/1.6 Arial,sans-serif;letter-spacing:.15em;color:#a1d5c0;margin-bottom:12px}.cap p{font-size:15px;margin-top:18px;color:#fff5d8}.cap i{color:var(--sun);margin:0 10px}
+
+[hidden]{display:none!important}.title{padding:28px 0 19px;gap:10px;flex-wrap:wrap}.title .sub{max-width:550px}
+.layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(385px,.93fr);gap:22px;align-items:start}
+.chart{aspect-ratio:1;position:relative;overflow:hidden;border-radius:18px;cursor:crosshair;isolation:isolate;background:#356e79;box-shadow:0 5px 15px #18424310}
+.chart>img,.chart>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.chart>svg{z-index:2;overflow:hidden}.needle,.scale,.readout{position:absolute;color:white;text-shadow:0 1px 3px #003e4a;pointer-events:none}
+.needle{top:4%;right:5%;font:700 15px Georgia;text-align:center}.needle b{display:block;font-size:25px;line-height:1}
+.scale{bottom:5%;left:5%;width:16.44736842%;text-align:center;border-bottom:3px solid white;font:15px Georgia;padding-bottom:4px}
+.readout{bottom:4%;right:4%;background:#103c43d9;padding:4px 10px;border-radius:8px;font-size:13px}
+.pin{position:absolute;transform:translate(-50%,-50%);color:white;border:2px solid ivory;background:#174844;box-shadow:0 2px 4px #08292b60;line-height:1;border-radius:100%;height:29px;width:29px;font-weight:bold;z-index:3}
+.pin:is(:hover,[aria-pressed=true]){background:var(--sun);color:#133a36;z-index:4}
+.trail{animation:move 8s linear infinite}@keyframes move{to{stroke-dashoffset:-45}}@media(prefers-reduced-motion:reduce){.trail{animation:none}}
+
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:12px 0 0}
+.legend b{color:#ad6322}.legend .jump{margin-left:auto}.jump{color:var(--sea);border-bottom:1px solid;font-weight:600;white-space:nowrap}
+.panel,.card,.note,.box{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.panel{padding:24px}.heading{gap:16px}.heading img{width:30%;max-width:136px;aspect-ratio:1.7;object-fit:cover;border-radius:10px}.no{font:bold 12px/1.9 Arial;letter-spacing:.14em;color:var(--sea)}
+.facts{margin:17px 0}.facts div{flex:1;text-align:center;border-left:1px solid var(--line);line-height:1.35}.facts div:first-child{border:0}
+.facts b{font-size:19px;display:block;font-weight:600;margin-top:5px}.tip{min-height:50px}
+.controls{gap:14px;flex-wrap:wrap}.controls label{flex:1;white-space:nowrap}.controls label select{margin-left:6px}
+input[type=search],select{background:white;padding:8px 12px;border:1px solid #b9c8bf;border-radius:8px;max-width:100%}
+#time{width:100%;margin:10px 0}.clock{display:flex;align-items:center;gap:5px;margin-top:12px;font-size:14px;cursor:pointer}.clock small{margin-left:auto}.band{padding:14px 16px;background:#edf2e9;margin:18px 0;border-radius:12px}
+#forecast{font-size:14px}.band .controls{gap:8px}.band select{padding:4px 6px;font-size:14px}.br{gap:6px;flex-wrap:wrap}
+.rank{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 0}.match{border:1px solid var(--line);padding:6px;gap:9px;border-radius:10px;font-weight:600;font-size:14px}.match :is(img,svg){width:40%;height:50px;object-fit:contain}
+
+.match:hover,.card:hover{background:#edf4ea;border-color:var(--sea)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px}
+.card{text-align:left;padding:18px}.card :is(img,svg){width:100%;height:150px;object-fit:contain;display:block;margin-bottom:12px}.card h3{margin-bottom:4px}.chip{display:inline-block;font-size:12px;padding:2px 9px;color:#266256;background:#e1f0e5;border-radius:20px}.stock{background:#f8ecd4;color:#885514}
+.note{padding:26px}.note h3{margin:10px 0}.note img{width:100%;display:block;aspect-ratio:2;object-fit:cover;border-radius:10px;margin-bottom:18px}.tips{grid-template-columns:1fr 1fr;gap:24px}.tips p+p{margin-top:10px}.note strong{color:var(--sea)}
+footer{margin:38px 0 18px;border-top:1px solid var(--line);padding-top:17px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;color:var(--muted);font-size:13px}
+dialog{margin:auto;border:none;border-radius:19px;max-width:min(550px,96vw);padding:0;background:var(--paper);color:inherit;max-height:96dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#08282ac4}body:has(dialog[open]){overflow:hidden}
+#close{font-size:28px;background:white;color:var(--ink);border-radius:50%;width:38px;height:38px;line-height:1;position:absolute;top:12px;right:12px}
+#about{padding:24px 26px}#about p{margin:8px 0}.portrait{background:linear-gradient(#dfebdf,#f7f5ee);text-align:center}
+.portrait :is(img,svg){height:180px;max-width:95%;object-fit:contain;vertical-align:middle}
+.plot{width:100%;height:auto;display:block}.visit{color:white;background:var(--sea);border-radius:8px;padding:10px 15px;margin-top:11px}
+@media(max-width:1080px){.grid:not(.tips){grid-template-columns:repeat(3,1fr)}.layout{gap:16px}.panel{padding:18px}.pin{height:24px;width:24px;font-size:13px}}
+@media(max-width:915px){.layout{grid-template-columns:1fr}.pin{width:28px;height:28px}.grid:not(.tips){grid-template-columns:1fr 1fr}.hero{min-height:190px}.legend{margin-top:8px}}
+
+@media(max-width:650px){
+header{flex-direction:column;height:auto;padding-top:12px;gap:9px}.brand{font-size:19px}.brand svg{width:28px;height:37px}.brand small{font-size:9px}nav{gap:0;width:100%;justify-content:space-around}nav button{padding:6px 3px}
+.hero{min-height:156px;border-radius:14px;margin-top:10px}.cap{align-self:flex-end;padding:16px}.hero::before{background:linear-gradient(0deg,#082c30ed,transparent 100%)}.cap i{margin:0 3px}.cap p{font-size:13px;margin-top:7px}.over{font-size:10px;margin-bottom:4px}
+.pin{width:24px;height:24px}
+.title{padding:20px 0 13px;gap:7px;display:block}.title .sub{margin-top:6px}h2{font-size:25px}
+.legend{gap:9px;font-size:12px}.facts b{font-size:16px}.scale,.readout{font-size:11px}
+.grid{gap:10px}.grid:not(.tips){grid-template-columns:repeat(2,minmax(0,1fr))}.tips{grid-template-columns:1fr}
+.card{padding:10px}.card :is(img,svg){height:90px}.card h3{font-size:16px}.note,#about{padding:18px}
+.panel{padding:14px}.match{font-size:13px;gap:4px}.match :is(img,svg){height:40px}
+.controls{gap:8px}.controls input{width:100%}.band{padding:9px}.band .controls label{font-size:13px}select{font-size:14px;padding:7px}.band select{font-size:13px}
+}
+
+#routes,.bill,.deal,.chartbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#routes{margin:16px 0 5px;gap:8px}
+#routes button,.bill button,.deal button,.ref,.chartbar button{font-size:14px;padding:5px 11px;border-radius:7px;background:#e2ece6;color:var(--sea)}
+#routes b{font:600 12px Arial;color:#60847a;margin-right:2px}
+#routes [aria-pressed=true],.bill button[aria-pressed=true],.deal button[aria-pressed=true],.ref:hover,.chartbar button:hover{background:#105449;color:#fff}
+#routes [aria-pressed=true] b{color:#ffca73}
+#chart .pin{transform:translate(-50%,-50%);width:clamp(19px,2vw,27px);height:clamp(19px,2vw,27px);font-size:13px}
+#chart .pin[aria-pressed=true]{box-shadow:0 0 0 2px #694b24;z-index:4}
+#chart .needle{top:auto;bottom:15%;right:5%;color:var(--ink);text-shadow:0 0 5px #fff}
+#chart .scale{border-color:var(--ink);color:var(--ink);text-shadow:0 0 5px #fff}
+.item{display:flex;flex-direction:column;text-align:left}
+.item .boxlink{display:flex;flex:1;align-items:center;flex-direction:column;margin-bottom:18px}
+.item h3{text-align:center;overflow-wrap:anywhere}
+.bill{padding:14px 19px;background:#e3ece4;border-radius:12px;margin-top:16px}
+.bill button{background:var(--paper)}
+.bill button:disabled{opacity:.55;cursor:auto}
+.deal{justify-content:space-between;border-top:1px solid var(--line);padding-top:12px}
+.deal strong{font-size:15px}.deal button{font-weight:bold}
+.ref{line-height:1.6;margin:0 6px 6px 0}
+#folio{max-width:none;width:min(96vw,1440px);height:94dvh;overflow:hidden}
+.chartbar{justify-content:space-between;padding:10px 16px}
+.chartbar a{color:var(--sea);font-size:14px}
+#sounding{overflow:auto;height:calc(100% - 62px);overscroll-behavior:contain;background:#365858;text-align:center}
+#sheet{display:block;margin:auto;height:auto;max-width:none;width:auto}
+#sheet.fit{max-width:100%;max-height:100%;cursor:zoom-in}
+#sheet:not(.fit){cursor:zoom-out}
+@media(max-width:650px){
+#chart .pin{font-size:11px;border-width:1px}
+#routes button{font-size:13px;padding:6px}
+.chartbar{gap:5px}.chartbar strong{display:none}
+nav button{font-size:14px}
+.item .boxlink{margin-bottom:10px}
+.deal{gap:6px}.deal strong{font-size:13px}
+
+.bill{padding:10px;gap:7px}
+#chart .readout{bottom:9px}
+}
+#lens{position:absolute;pointer-events:none;left:5%;bottom:14%;width:min(25%,150px);aspect-ratio:1;overflow:hidden;border:2px solid #fcf9e9;background:#255779;border-radius:50%;box-shadow:0 1px 8px #002d3266;z-index:7}
+#lens svg{width:100%;height:100%;position:absolute;inset:0}
+.rigplan{margin:14px 0 16px;border-top:1px solid var(--line);padding-top:15px}
+#kitParts{margin:9px 0}.rigplan .controls label{flex:0}
+.rigplan [data-item]{padding:3px 9px;font-size:13px}
+.qty{display:flex;align-items:center;gap:4px;font-weight:600}
+.qty b{min-width:20px;text-align:center}
+.deal .qty button{width:30px;height:30px;padding:2px;border-radius:50%;font-size:18px;line-height:1}
+.deal .qty button:disabled{opacity:.55;cursor:auto}
+@media(max-width:650px){
+  .rigplan .controls{gap:6px 12px}.rigplan .controls label{flex:1}
+  .rigplan #loadout{max-width:156px}
+  .deal .qty{margin-right:auto}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand">
+<svg viewBox="0 0 38 47" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M19 1v5m-8 5 8-6 8 6H11m2 0v8h12v-8M9 19h20M14 19l-3 18m13-18 3 18M2 36q4 3 8 1t8 0 8 0 9 0M6 43q4-2 8 0t8 0 9 0M2 12l6 2m22 0 6-2"/><path fill="#edac49" d="M13 25l12-4 1 6-14 5z"/></g></svg>
+<div>威海·青屿湾<small>QINGYU BAY</small></div></div>
+<nav aria-label="手记目录">
+<button data-tab="map" aria-current="page">钓区地图</button><button data-tab="species">鱼种图鉴</button><button data-tab="gear">补给清单</button><button data-tab="manual">港口手册</button>
+</nav>
+</header>
+
+<main>
+<div class="hero"><img id="cover" alt="青屿港与松林海岸"><div class="cap"><div class="over">FIELD NOTES &nbsp; / &nbsp; 湾内垂钓手记</div><h1>威海·青屿湾</h1><p id="stats"></p></div></div>
+<section id="map">
+<div class="title"><h2>沿岸与外海</h2><p class="sub">选择数字看推荐落点，或点水面试探水深。用方向键微调落点。</p></div>
+<div class="layout">
+<div>
+<div class="chart" id="chart" tabindex="0" role="group" aria-label="钓区图，选择落点查看建议">
+<img id="plan" alt="俯瞰威海·青屿湾及周边水域" draggable="false">
+<svg id="route" aria-hidden="true" viewBox="0 0 160 160"></svg>
+<div id="lens" aria-hidden="true" hidden><img alt=""><svg viewBox="0 0 100 100"></svg></div><div class="needle">N<b>↑</b></div><div class="scale">100 m</div><span id="notice" class="readout" role="status"></span>
+</div>
+<div class="legend"><span>● 钓钩落点</span><span><b>◆</b> 抛竿位置</span><span>白线抛竿 · 橙线行船</span><button id="reset" class="jump">回到北栈桥</button></div><div id="routes"></div><button class="visit" id="paper">查看高清纸图与港区详图 →</button>
+</div>
+<div class="panel">
+<div class="heading"><div><div id="number" class="no"></div><h2 id="bay"></h2><small id="origin"></small></div><img id="scene" alt=""></div>
+<div class="facts" id="cast"></div>
+<p class="tip" id="tips"></p>
+
+<div class="band">
+<div class="br"><label for="time"><strong id="hour"></strong></label><span id="forecast"></span></div>
+<input type="range" id="time" min="0" max="1439" value="360" aria-label="湾内时刻">
+<div class="controls">
+<label>周期<select id="day" aria-label="天气周期"></select></label>
+<label>用饵<select id="bait" aria-label="试钓饵"></select></label></div>
+<label class="clock"><input type="checkbox" id="follow"> 跟随湾内时间 <small>按本机时钟推算</small></label>
+</div>
+<div class="br"><h3>这里值得试</h3><button class="jump" id="allHere">钓区鱼种</button></div>
+<div class="rank" id="best"></div>
+<p class="sub" id="legend"></p>
+</div>
+</div>
+</section>
+<section id="species" hidden>
+<div class="title"><h2>水下的邻居</h2><p class="sub">选择鱼种查看达标线、习性和建议钓点。</p></div>
+<div class="controls"><input type="search" id="query" placeholder="搜索鱼名或钓饵" aria-label="搜索鱼名或钓饵">
+<select id="source" aria-label="鱼种来源"><option value="">全部鱼种</option><option value="island">本湾新鱼</option><option value="stock">原有鱼种</option></select>
+<select id="region" aria-label="分布区域"><option value="">全部钓区</option></select>
+<button class="jump" id="clear">重置</button><span class="sub" id="total" role="status"></span></div>
+<div class="grid" id="album"></div>
+</section>
+<section id="gear" hidden>
+<div class="title"><h2>出海前的补给</h2><p class="sub">查找门店、随轮线杯和适用鱼种。点选搭配可补齐清单中的缺件，按 + / − 调数量。需在游戏内到柜台购买。</p></div>
+<div class="rigplan">
+<div class="controls">
+<label>按钓法备货<select id="loadout"></select></label>
+<strong id="quote"></strong>
+<button class="ref" id="seek"></button>
+<button class="jump" id="starter">加入这套</button>
+</div>
+<div id="kitParts" class="br"></div>
+<div id="rigInfo" class="sub"></div>
+</div>
+<div class="controls" id="gearTools">
+<input id="find" type="search" aria-label="查物品或目标鱼" placeholder="物品、用途或鱼名">
+<select id="place" aria-label="按门店筛选"><option value="">全部门店</option></select>
+<select id="group" aria-label="按用途筛选"><option value="">全部用途</option></select>
+<button id="gearReset" class="jump">重置</button><span id="shown" class="sub" role="status"></span>
+</div>
+<div class="bill">
+<button id="showList" aria-pressed="false">查看清单</button>
+<strong id="expense" aria-live="polite"></strong>
+<button id="emptyList">清空</button>
+</div>
+<div class="grid" id="shelf"></div>
+</section>
+<section id="manual" hidden>
+<div class="title"><h2>沿着海街走</h2><p class="sub">青屿港共有六个服务点。面朝外海时，左手是西堤，右手是东堤。</p></div>
+<div class="grid tips" id="notes"></div>
+</section>
+</main>
+<footer><span id="revision"></span><span>按湾内的一周天气周期推演，具体渔获以游戏为准。</span></footer>
+</div>
+<dialog aria-labelledby="fishTitle" id="detail"><button id="close" aria-label="关闭" autofocus>×</button><div id="entry"></div></dialog>
+<dialog id="folio" aria-label="青屿湾港区详图">
+<div class="chartbar"><strong>青屿湾 · 等深图</strong><button id="fit">原图尺寸</button><a download="青屿湾等深图.png" id="download">保存纸图</a><button id="closeSheet">关闭</button></div>
+<div id="sounding"><img id="sheet" class="fit" alt="青屿湾纸图，左下角为港区放大图"></div></dialog>
+<script>
+'use strict';
+const D=/* SOURCE */;
+const $=id=>document.getElementById(id);
+const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const fish=[...D.fish,...D.nativeFish], marks=Object.entries(D.journal.marks);
+const region=id=>D.zones.find(z=>z.id===id);
+// Only decode art when it first appears; reuse a short URL across panels.
+const img=k=>{
+  const src=D.images[k];
+  if(!src)throw Error('缺少图片：'+k);
+  if(!src.startsWith('data:'))return src;
+  const raw=atob(src.slice(src.indexOf(',')+1)),bytes=new Uint8Array(raw.length);
+  for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+  return D.images[k]=URL.createObjectURL(new Blob([bytes],{type:'image/png'}));
+};
+const site=id=>D.sites.find(p=>p.id===id);
+const options=(id,pairs)=>pairs.forEach(([key,label])=>$(id).add(new Option(label,key)));
+const facts=rows=>rows.map(([key,val])=>'<div><small>'+safe(key)+'</small><b>'+safe(val)+'</b></div>').join('');
+
+const base=D.bounds, west=base.x-base.sx/2,north=base.z+base.sz/2;
+const bed=D.grid, values=new DataView(Uint8Array.from(atob(bed.depthCM),c=>c.charCodeAt(0)).buffer);
+function sample(x,z){
+  let u=(x-bed.x)/bed.step,v=(z-bed.z)/bed.step;
+  const i=Math.floor(u),j=Math.floor(v),w=bed.width;
+  if(i<0||j<0||i>=w-1||j>=bed.height-1)return 0;
+  u-=i;v-=j;
+  const get=k=>values.getInt16(2*(i+j*w+k),true)/100;
+  return u<=v?(1-v)*get(0)+(v-u)*get(w)+u*get(w+1):(1-u)*get(0)+(u-v)*get(1)+v*get(w+1);
+}
+function zoneAt(x,z){
+  const hit=r=>Math.abs(r.x-x)<=r.sx/2&&Math.abs(r.z-z)<=r.sz/2;
+  if(!hit(base)||D.dry.some(hit)||D.isles.some(p=>Math.hypot(x-p.x,z-p.z)<=p.radius)||sample(x,z)<=0)return null;
+  return D.zones.find(hit)||null;
+}
+function score(f,zone,depth,h,rain){
+  const i=Math.floor(h/4),m=(h%4)/4;
+  const activity=f.activity[i]*(1-m)+f.activity[(i+1)%6]*m;
+  const gap=Math.max(0,f.depthM[0]-depth,depth-f.depthM[1]);
+  return f.weight*(zone.weights[f.id]||0)*activity*(.12+.88/(1+gap*gap))*(1+rain*(f.rainFactor-1));
+}
+const depthText=f=>f.depthM.join(' – ')+' m';
+const names=f=>f.baits?.map(b=>D.journal.baitNames[b]||b).join('、')||'沿用原有钓饵规则';
+const pad=n=>String(n).padStart(2,'0');
+const tag=f=>f.baits?'<span class="chip">本湾新鱼</span>':'<span class="chip stock">原有鱼种</span>';
+function portrait(f){
+  if(f.baits)return '<img alt="" src="'+img(f.id+'_mIcon')+'">';
+  return '<svg viewBox="0 0 160 96" aria-hidden="true"><path d="M37 47Q69 13 110 29Q137 38 148 51Q119 74 85 71Q55 68 37 54L13 70L17 50L13 31Z" fill="#87aba1"/><path d="M53 32Q77 19 90 15L106 27M67 69L56 80L94 73" fill="#72988c"/><circle cx="126" cy="46" r="4" fill="#16464b"/><path d="M114 37Q101 51 114 62M46 49Q64 53 90 48" fill="none" stroke="#f9f6e6" stroke-width="2"/></svg>';
+}
+
+let current=null;
+const heading=(dx,dz)=>['北','东北','东','东南','南','西南','西','西北'][Math.round(Math.atan2(dx,dz)*4/Math.PI+8)%8];
+function castLens(a,b,x,z){
+  const span=Math.max(38,Math.hypot(a-x,b-z)*1.62);
+  const lens=$('lens');
+  lens.hidden=span>110;
+  if(lens.hidden)return;
+  const minX=(a+x-span)/2,maxZ=(b+z+span)/2;
+  const toX=p=>100*(p-minX)/span,toY=p=>100*(maxZ-p)/span;
+  const line='M'+toX(a)+' '+toY(b)+'L'+toX(x)+' '+toY(z);
+  const color='#172d35';
+  const room=lens.firstElementChild;
+  room.src=img('Navigation');
+  room.style.cssText='position:absolute;left:'+toX(west)+'%;top:'+toY(north)+'%;width:'+base.sx*100/span+'%;max-width:none';
+  lens.lastElementChild.innerHTML='<path d="'+line+'" stroke="'+color+'" stroke-width="3.3"/><path d="'+line+'" stroke="#fff" stroke-dasharray="4 2" stroke-width="1.7"/>'+
+    '<path transform="translate('+toX(a)+' '+toY(b)+')" d="M0 -6 L6 0 0 6 -6 0 Z" stroke="#3e301a" stroke-width="1.8" fill="#ffb741"/>'+
+    '<circle cx="'+toX(x)+'" cy="'+toY(z)+'" r="5" fill="#12564c" stroke="white" stroke-width="2.5"/>';
+}
+function pick(x,z){
+  const zone=zoneAt(x,z);
+  if(!zone){$('notice').textContent='非钓点 · 请点开阔水面';return}
+  const n=marks.findIndex(([id])=>id===zone.id);
+  const [tx,tz,pier,image,tip]=marks[n][1];
+  const afloat=Array.isArray(pier);
+  const [ax,az]=afloat?pier:[site(pier).position[0],site(pier).position[2]];
+  const origin=afloat?'停船点':site(pier).displayName;
+  const track=D.tracks[zone.id];
+  const length=track?.slice(1).reduce((n,p,i)=>n+Math.hypot(p[0]-track[i][0],p[1]-track[i][1]),0);
+  const distance=Math.hypot(x-ax,z-az),depth=sample(x,z),preset=tx===x&&tz===z;
+  current={x,z,zone,depth};
+  $('bay').textContent=zone.title;
+  $('origin').textContent=afloat?'船钓 · 航程约 '+Math.round(length)+' m':'岸钓 · '+origin;
+  $('number').textContent='SPOT '+pad(n+1)+(preset?'  /  推荐':'  /  自选');
+  $('scene').src=img(image);
+  $('notice').textContent=(preset?pad(n+1)+'  ':'')+zone.title+' · '+depth.toFixed(2)+' m';
+  $('cast').innerHTML=facts([['水深',depth.toFixed(2)+' m'],['朝向',heading(x-ax,z-az)],['抛投距离',distance.toFixed(1)+' m']]);
+  $('tips').textContent=preset?tip:'从'+origin+'测算。自选点只读水深和鱼群，远投前留意桥栏、岛礁和钓组射程。';
+  const pos=(x,z)=>((x-west)*160/base.sx)+' '+((north-z)*160/base.sz);
+  const line='M'+pos(ax,az)+' L'+pos(x,z);
+  castLens(ax,az,x,z);
+  const path=track?'M'+track.map(q=>pos(...q)).join(' L'):'';
+  const lane=track?'<path d="'+path+'" fill="none" stroke="#693a1a" stroke-width="1.05"/><path d="'+path+'" fill="none" stroke="#ffb755" stroke-width=".68"/>':'';
+  $('route').innerHTML=lane+'<path d="'+line+'" fill="none" stroke="#093734" stroke-width="1.15"/>'+
+    '<path class="trail" d="'+line+'" fill="none" stroke="#fff2c7" stroke-width=".68" stroke-dasharray="2 1"/>'+
+    '<path transform="translate('+pos(ax,az)+')" d="M0 -1.9L1.9 0 0 1.9 -1.9 0Z" fill="#ffbb4d" stroke="#552e0d" stroke-width=".38"/>'+
+    '<circle transform="translate('+pos(x,z)+')" r="1.55" fill="#1a514e" stroke="white" stroke-width=".84"/>';
+  document.querySelectorAll('.pin').forEach((p,i)=>p.setAttribute('aria-pressed',String(preset&&i===n)));
+  document.querySelectorAll('[data-route]').forEach(p=>p.setAttribute('aria-pressed',String(p.dataset.route===zone.id)));
+  rank();
+}
+function islandClock(ms){
+  // Same epoch and rate as the local server's worldDayAndHour and gameMinuteOfDayAt.
+  const minutes=Math.floor((ms-1438387200000)/2500),n=D.hours.length*60;
+  const tick=(minutes%n+n)%n;
+  return [Math.floor(tick/1440),tick%1440];
+}
+function simulate(){
+  const m=Number($('time').value),day=Number($('day').value),h=m/60;
+  const i=day*24+Math.floor(h),fraction=(m%60)/60;
+  const next=D.hours[(i+1)%D.hours.length];
+  const weather=D.hours[i].map((v,j)=>v+(next[j]-v)*fraction);
+  return {h,weather,time:pad(Math.floor(h))+':'+pad(m%60)};
+}
+function rank(){
+  const {h,weather,time}=simulate(),bait=$('bait').value;
+  const [temp,cloud,rain,storm,wind]=weather;
+  const sky=storm>.01?'雷雨':rain>.5?'大雨':rain>.01?'有雨':cloud>.3?'多云':cloud>.1?'少云':'晴';
+  $('hour').textContent=time;
+  $('time').setAttribute('aria-valuetext',time);
+  $('forecast').textContent=sky+' · '+temp.toFixed(1)+' °C · '+(wind/3.6).toFixed(1)+' m/s';
+  const order=fish.filter(f=>!bait||f.baits?.includes(bait)).map(f=>[f,score(f,current.zone,current.depth,h,rain)])
+      .filter(([,w])=>w>0).sort((a,b)=>b[1]-a[1]);
+  const key=JSON.stringify(order.slice(0,6).map(([f])=>f.id));
+  if($('best').dataset.order!==key){
+    $('best').dataset.order=key;
+    $('best').innerHTML=order.slice(0,6).map(([f])=>'<button class="pair match" data-fish="'+safe(f.id)+'">'+portrait(f)+'<span>'+safe(f.name)+'</span></button>').join('')||
+      '<p>没有已确认适饵的新鱼，试试不限。</p>';
+  }
+  $('legend').textContent='按钓区、水深、时段和降雨排列，表示相对活跃度。'+(bait?'选饵后只列已确认适饵的新鱼。':'原有鱼种以剪影表示，适饵请查游戏图鉴。');
+}
+function tab(id){
+  document.querySelectorAll('main section').forEach(el=>el.hidden=el.id!==id);
+  document.querySelectorAll('nav button').forEach(b=>b.dataset.tab===id?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+  if(id==='species')album();
+  if(id==='gear')shelves();
+}
+
+function album(){
+  const query=$('query').value.trim().toLowerCase(),key=$('source').value,area=region($('region').value);
+  const rows=fish.filter(f=>(key===''||key===(f.baits?'island':'stock'))&&
+    (f.name+' '+(f.baits?names(f):'')).toLowerCase().includes(query)&&(!area||area.weights[f.id]>0));
+  $('total').textContent=rows.length?'共 '+rows.length+' 种':'未找到，试试重置筛选。';
+  $('album').innerHTML=rows.map(f=>'<button data-fish="'+safe(f.id)+'" class="card">'+tag(f)+portrait(f)+'<h3>'+safe(f.name)+'</h3><small>偏好水深 '+safe(depthText(f))+'</small></button>').join('');
+}
+function filter(id){
+  $('query').value=$('source').value='';$('region').value=id;tab('species');
+}
+function curve(f){
+  const seq=f.activity.concat(f.activity[0]),peak=Math.max(...seq,.01);
+  const pts=seq.map((v,i)=>[16+i*66,62-55*v/peak]);
+  const path='M'+pts.map(p=>p.join(' ')).join(' L');
+  return '<svg class="plot" viewBox="0 0 428 88" role="img" aria-label="每天相对活跃度"><path d="'+path+' V64 H16Z" fill="#d4e7db"/>'+
+    '<path d="'+path+'" fill="none" stroke="#137066" stroke-width="2.5"/>'+
+    pts.map(([x,y],i)=>'<circle cx="'+x+'" cy="'+y+'" r="3.7" fill="'+(seq[i]===peak?'#ce7512':'#137066')+'"/>'+
+        '<text font-size="12" fill="#526761" x="'+x+'" y="80" text-anchor="middle">'+pad(i*4)+'时</text>').join('')+'</svg>';
+}
+function describe(f){
+  const {h,weather,time}=simulate(),rain=weather[2];
+  const spots=marks.map(([id,[x,z]])=>[region(id),score(f,region(id),sample(x,z),h,rain)])
+       .filter(([,s])=>s>0).sort((a,b)=>b[1]-a[1]);
+  const top=spots[0]?.[0];
+  const grades=f.baits?'<div class="facts">'+facts([['达标',f.qualifying+' g'],['上星',f.star+' g'],['上蓝',f.blue+' g']])+'</div>':
+       '<p class="sub">这是混养的原有鱼种，图示为通用剪影。体重标准、饵料和模型沿用客户端原有资料。</p>';
+  const peak=4*f.activity.indexOf(Math.max(...f.activity));
+  const local=(f.baits||[]).filter(k=>k.startsWith(D.prefix));
+  const other=(f.baits||[]).filter(k=>!k.startsWith(D.prefix));
+  const choices=local.map(k=>'<button class="ref" data-item="'+safe(k.slice(D.prefix.length))+'">'+safe(D.journal.baitNames[k])+'</button>').join('');
+  $('entry').innerHTML='<div class="portrait">'+portrait(f)+'</div><div id="about"><div class="line"><h2 id="fishTitle">'+safe(f.name)+'</h2>'+tag(f)+'</div>'+
+    '<p>'+safe(f.description||'')+'</p>'+grades+
+    '<p>偏好水深　'+safe(depthText(f))+'　·　'+(f.rainFactor===1?'晴雨均可':f.rainFactor>1?'雨天较活跃':'晴天较活跃')+'</p>'+
+    (choices?'<p>本地钓饵</p>'+choices:'')+(other.length?'<p>其他钓饵　'+safe(other.map(k=>D.journal.baitNames[k]).join('、'))+'</p>':'')+
+    '<small>昼夜活动曲线　·　'+pad(peak)+':00 前后较活跃</small>'+curve(f)+
+
+    (top?'<button id="go" class="visit">看 '+time+' 推荐落点 · '+safe(top.title)+' →</button>':'')+'</div>';
+  if(top)$('go').onclick=()=>{
+    $('detail').close();$('bait').value='';tab('map');
+    choose(top.id);$('chart').focus();$('chart').scrollIntoView({block:'center'});
+  };
+  openEntry();
+}
+function choose(id){const [x,z]=D.journal.marks[id];pick(x,z)}
+$('chart').onclick=ev=>{
+  if(ev.target.closest('.pin'))return;
+  const b=$('chart').getBoundingClientRect();
+  pick(west+base.sx*(ev.clientX-b.x)/b.width,north-base.sz*(ev.clientY-b.y)/b.height);
+};
+$('chart').onkeydown=ev=>{
+  const action={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowDown:[0,-1],ArrowUp:[0,1]}[ev.key];
+  if(!action||!current)return;
+  ev.preventDefault();pick(current.x+action[0],current.z+action[1]);
+};
+$('close').onclick=()=>$('detail').close();
+document.addEventListener('click',e=>{
+  const btn=e.target.closest('button[data-fish]');
+  if(btn)describe(fish.find(f=>f.id===btn.dataset.fish));
+});
+
+$('cover').src=img('Qingyu');$('plan').src=img('Navigation');
+$('revision').textContent='威海·青屿湾 · 水域手记  /  '+D.version;
+$('stats').innerHTML=[marks.length+' 处钓区',D.fish.length+' 种新鱼',D.nativeFish.length+' 种原有鱼'].join('<i>·</i>');
+$('allHere').onclick=()=>filter(current.zone.id);
+$('clear').onclick=()=>filter('');
+$('reset').onclick=()=>choose('pier');
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>tab(b.dataset.tab));
+for(const id of ['query','region','source'])$(id).oninput=album;
+for(const id of ['time','day'])$(id).oninput=()=>{$('follow').checked=false;rank()};
+$('bait').oninput=rank;
+function sync(){
+  if(!$('follow').checked)return;
+  const [d,m]=islandClock(Date.now());
+  if(d!==Number($('day').value)||m!==Number($('time').value)){
+    $('day').value=d;$('time').value=m;rank();
+  }
+}
+$('follow').onchange=sync;
+window.setInterval(sync,1000);
+document.addEventListener('visibilitychange',sync);
+options('day',D.weather.map((_,i)=>[i,'第 '+(i+1)+' 天']));
+options('bait',[['','不限'],...Object.entries(D.journal.baitNames)]);
+options('region',marks.map(([id])=>[id,region(id).title]));
+marks.forEach(([id,[x,z]],i)=>{
+  const b=document.createElement('button');
+  b.className='pin';
+  b.style.left=100*(x-west)/base.sx+'%';b.style.top=100*(north-z)/base.sz+'%';
+  b.setAttribute('aria-label',region(id).title);
+  b.title=region(id).title; b.textContent=i+1;
+  b.onclick=()=>choose(id);$('chart').append(b);
+  const link=document.createElement('button');link.dataset.route=id;link.innerHTML='<b>'+pad(i+1)+'</b> '+safe(region(id).title);link.onclick=()=>{choose(id);if(innerWidth<916)$('chart').scrollIntoView({block:'start'})};$('routes').append(link);
+});
+choose('pier');
+const products=new Map(D.goods.map(p=>[p.key,p]));
+const families={3:'钓竿',6:'渔轮与线杯',8:'渔轮与线杯',11:'钓线与附件',12:'钓钩与铅坠',13:'钓线与附件',14:'钓线与附件',15:'钓线与附件',17:'拟饵',18:'诱饵',26:'餐饮',27:'鲜饵',28:'浮漂与钓组',29:'钓钩与铅坠',31:'浮漂与钓组',35:'浮漂与钓组',40:'水域图',41:'工具与材料',42:'工具与材料',44:'浮漂与钓组',47:'浮漂与钓组'};
+const coins=n=>(n/100).toFixed(2)+' 银币';
+const basket=new Map();
+const targets=p=>D.fish.filter(f=>f.baits.includes(D.prefix+p.key));
+const cost=p=>p.installedIn?'随轮交付':coins(p.silverCents);
+const linkName=p=>products.get(p.installedIn||p.spool)?.name;
+let listOnly=false;
+function shelves(){
+  const query=$('find').value.trim().toLowerCase();
+  const rows=D.goods.filter(p=>(!listOnly||basket.has(p.key))&&
+      (!$('group').value||families[p.category]===$('group').value)&&
+      (!$('place').value||p.store===$('place').value)&&
+      [p.name,p.description,D.shops[p.store],linkName(p),...targets(p).map(f=>f.name)].join(' ').toLowerCase().includes(query));
+  $('shown').textContent=rows.length?rows.length+' 项 · 其中 '+rows.filter(p=>!p.installedIn).length+' 项单售':listOnly?'清单里没有匹配的物品。':'试试其他名称或用途。';
+  $('shelf').innerHTML=rows.map(p=>'<article class="item card"><button class="boxlink" data-item="'+safe(p.key)+'"><small>'+safe(D.shops[p.store])+'</small><img loading="lazy" alt="" src="'+img(p.image)+'"><h3>'+safe(p.name)+'</h3></button>'+
+   '<div class="deal"><strong>'+cost(p)+'</strong>'+(p.installedIn?'<button data-item="'+safe(p.installedIn)+'">看配轮</button>':'<span class="order" data-order="'+safe(p.key)+'"></span>')+'</div></article>').join('');
+  totalCost();
+}
+function totalCost(){
+  let pay=0,qty=0;
+  for(const [key,n] of basket){pay+=products.get(key).silverCents*n;qty+=n}
+  $('expense').textContent=qty+' 件 · '+coins(pay);
+  $('emptyList').disabled=!basket.size;
+  $('showList').textContent=listOnly?'查看全部':'查看清单';
+  $('showList').setAttribute('aria-pressed',String(listOnly));
+  document.querySelectorAll('.order').forEach(b=>{
+    const k=b.dataset.order,n=basket.get(k)||0,key=safe(k),label=safe(products.get(k).name);
+    b.innerHTML=n?'<span class="qty"><button aria-label="减少'+label+'" data-less="'+key+'">−</button><b>'+n+'</b><button aria-label="增加'+label+'" data-take="'+key+'"'+(n>=99?' disabled':'')+'>+</button></span>':'<button aria-label="加入'+label+'" data-take="'+key+'">加入</button>';
+  });
+  const count=[...batch(selectedKit())].reduce((sum,[k,n])=>sum+Math.max(0,n-(basket.get(k)||0)),0);
+  $('starter').textContent=count?'加入缺少的 '+count+' 件':'清单已备齐 ✓';
+}
+function goodsDetail(key){
+  const p=products.get(key),matches=targets(p),count=p.units?p.units+' 份':p.portions?p.portions+' 次':'';
+  const linked=linkName(p)?'<button class="ref" data-item="'+safe(p.installedIn||p.spool)+'">'+(p.spool?'配套线杯':'随轮交付')+' · '+safe(linkName(p))+' →</button>':'';
+  $('entry').innerHTML='<div class="portrait"><img alt="" src="'+img(p.image)+'"></div><div id="about"><small>'+safe(D.shops[p.store])+' · '+safe(families[p.category])+(count?' · '+count:'')+'</small>'+
+      '<h2 id="fishTitle">'+safe(p.name)+'</h2><p>'+safe(p.description)+'</p>'+linked+
+      (matches.length?'<h3>适用鱼种</h3><p>'+matches.map(f=>'<button class="ref" data-fish="'+safe(f.id)+'">'+safe(f.name)+'</button>').join('')+'</p>':'')+
+      '<div class="deal"><strong>'+cost(p)+'</strong>'+(p.installedIn?'':'<span class="order" data-order="'+safe(p.key)+'"></span>')+'</div></div>';
+  totalCost();openEntry();
+}
+function openEntry(){
+  if(!$('detail').open)$('detail').showModal();
+  $('detail').scrollTop=0;
+  $('close').focus({preventScroll:true});
+}
+function startList(active){
+  listOnly=active;
+  $('place').value=$('group').value=$('find').value='';
+  shelves();
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.item)goodsDetail(b.dataset.item);
+  const k=b.dataset.take||b.dataset.less;
+  if(k){
+    const scope=b.closest('#entry')||$('shelf'),plus=!!b.dataset.take;
+    setQty(k,(basket.get(k)||0)+(plus?1:-1));
+    listOnly?shelves():totalCost();
+    const selector=plus?'take':'less',key=CSS.escape(k);
+    const next=scope.querySelector('[data-'+selector+'="'+key+'"]:enabled')||scope.querySelector('[data-order="'+key+'"] button:enabled');
+    (next||$('showList')).focus({preventScroll:true});
+  }
+});
+function setQty(key,n){
+  if(n<=0)basket.delete(key);
+  else if(!products.get(key).installedIn)basket.set(key,Math.min(n,99));
+}
+function batch(kit) {
+  const counts=new Map();
+  for(const k of kit.parts)counts.set(k,(counts.get(k)||0)+1);
+  return counts;
+}
+const selectedKit=()=>D.kits[Number($('loadout').value)];
+function showKit(){
+  const kit=selectedKit(),counts=batch(kit);
+  const pay=kit.parts.reduce((sum,k)=>sum+products.get(k).silverCents,0);
+  $('quote').textContent=kit.parts.length+' 件 · '+coins(pay);
+  $('kitParts').innerHTML=[...counts].map(([k,n])=>'<button class="ref" data-item="'+safe(k)+'">'+safe(products.get(k).name)+(n>1?' × '+n:'')+'</button>').join('');
+  $('rigInfo').textContent=kit.note;
+  $('seek').textContent='看钓点 · '+region(kit.zone).title+' →';
+}
+options('loadout',D.kits.map(({title},i)=>[i,title]));
+$('loadout').onchange=()=>{showKit();totalCost()};
+$('seek').onclick=()=>{
+  const kit=selectedKit();
+  $('bait').value=D.prefix+kit.parts.at(-1);tab('map');choose(kit.zone);
+  $('chart').focus();$('chart').scrollIntoView({block:'center'});
+};
+$('starter').onclick=()=>{
+  for(const [k,n] of batch(selectedKit()))setQty(k, Math.max(basket.get(k)||0,n));
+  startList(true);
+};
+showKit();
+$('gearReset').onclick=()=>startList(false);
+$('showList').onclick=()=>startList(!listOnly);
+$('emptyList').onclick=()=>{basket.clear();startList(false)};
+for(const id of ['find','group','place'])$(id).oninput=shelves;
+options('place',Object.entries(D.shops));
+options('group',[...new Set(Object.values(families))].map(k=>[k,k]));
+function zoomSheet(x=.5,y=.5){
+  const fit=$('sheet').classList.toggle('fit');
+  $('fit').textContent=fit?'原图尺寸':'适应窗口';
+  const holder=$('sounding');
+  if(!fit)holder.scrollTo(x*$('sheet').offsetWidth-holder.clientWidth/2,y*$('sheet').offsetHeight-holder.clientHeight/2);
+}
+$('paper').onclick=()=>{
+  $('sheet').src=$('download').href=img('Chart');
+  $('sheet').className='fit';$('fit').textContent='原图尺寸';
+  $('folio').showModal();
+};
+$('fit').onclick=()=>zoomSheet();
+$('sheet').onclick=e=>{const r=e.target.getBoundingClientRect();zoomSheet((e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)};
+$('closeSheet').onclick=()=>$('folio').close();
+const notes=[
+  ['Ways','先认路，再配钓组','从北栈桥回到海街，靠西依次能找到渔具社、管理中心和绳网行。面向门口按 <strong>E</strong> 进入。','渔具社供应竿、轮、线、饵和钓组配件。去绳网行找手工具和材料。'],
+  ['Market','东堤的鱼市','收竿后把渔获入护，沿栈桥向东转，在鱼市查看报价。也可以带着鱼回岸再卖。','鱼市旁边的小灶卖饭和饮品。维修铺就在海街的东端。'],
+  ['galley','海街小灶','鲜虾大包和玉米饼适合赶早船。天气凉时可以捎一杯焙香绿茶，分几次喝。','补给清单里的次数按一件计算。<strong>清单金额</strong>是计划花费，实际消耗在背包中操作。'],
+  ['boatyard','送修前先看报价','到海堤维修铺检查钓具损耗。选好要修的部件，核对报价后再确认。','开工前不扣钱。若手里的装备变了，重新检查后再下单。'],
+  ['Seat','沿海滨路找钓台','收好钓具，沿木桥上岸，在路边找到海巡四轮摩托。西行去松林渔排，东行去蛤蜊湾钓台。','靠近按 <strong>E</strong>，用 <strong>W / S</strong> 进退，<strong>A / D</strong> 转向。空格刹车，停稳按 E 下车。'],
+  ['Helm','驾船绕开外礁','青屿号停在北栈桥东侧。先朝北开出港口，再按图上的橙色航线绕开浅礁。','按 <strong>空格</strong> 减速。停稳后按 <strong>E</strong> 上甲板，再拿出钓具。回港时收好钓组，靠近驾驶位再按 E。'],
+  ['Headlights','暮色里的海滨路','四轮摩托的双灯照着车头方向，天暗后跟着灯光看弯道。东去是蛤蜊湾，西去是松林渔排。','抵达钓台前减速，在路边找一处平地停车。'],
+  ['Homeward','循灯回港','北栈桥伸向海面，港区夜里会亮起一排暖灯。驾驶位前的白光朝向船头，左舷红灯，右舷绿灯。','沿来时的航线绕回湾内，在栈桥东侧放慢速度。'],
+  ['Pots','随身带一张等深图','右下角导航用于认路。完整等深图由<strong>青屿湾管理中心</strong>出售，售价 '+coins(D.paperSilverCents)+'。','购入后在本水域按 <strong>M</strong> 打开。纸图左下角是港区放大图。'],
+  ['Shower','收竿再出发','入护或放流后收回钓组，打开水域选择页，选择出发水域并点<strong>进入</strong>。','手记按湾内一周的天气周期推算。可以调整时间看鱼种变化，也可以勾选跟随时间。']
+];
+$('notes').innerHTML=notes.map(([key,title,a,b],i)=>'<article class="note"><img alt="" src="'+img(key)+'"><span class="no">NOTE '+pad(i+1)+'</span><h3>'+title+'</h3><p>'+a+'</p><p>'+b+'</p></article>').join('');
+</script></body></html>

@@ -1,0 +1,1090 @@
+{
+  "version": "0.7.0",
+  "techniqueRatings": [4, 9, 8, 10],
+  "optics": {
+    "version": 1,
+    "deep": [0.105, 0.305, 0.37],
+    "grazing": [0.16, 0.31, 0.39],
+    "scatter": [0.105, 0.36, 0.335],
+    "attenuation": [1.16, 0.52, 0.4],
+    "subsurface": 0.68,
+    "sunScatter": 0.83,
+    "sunFalloff": 4.5,
+    "fresnel": 2.75,
+    "roughness": 0.09
+  },
+  "title": "威海 · 青屿湾",
+  "intro": "胶东半岛东端，海草房依山而建，黑松林一直伸到礁脊上。清晨可在港口抛亮片，沿海滨路西行到松林钓台，或从东泊位驾船去外礁探钓。管理中心出售水域图。",
+  "paperSilverCents": 500,
+  "marketPercent": 105,
+  "fish": [
+    {
+      "id": "qy_rock",
+      "name": "许氏平鲉",
+      "min": 128,
+      "max": 2850,
+      "qualifying": 360,
+      "star": 1560,
+      "blue": 2390,
+      "weight": 32,
+      "lengthK": 0.036,
+      "rarity": 0,
+      "description": "当地人常叫它黑鲪。深色杂斑在阴影里很难辨认。天将黑时，贴着东堤外侧的石脚缓收亮片，或用虾米探底。",
+      "baits": [
+        "@spinner",
+        "spinnerbaits_1118",
+        "spinner_2713",
+        "worm_01",
+        "muckworm",
+        "fb_nereis",
+        "fb_lugworm",
+        "fb_shrimp",
+        "fb_squid",
+        "fb_lf_makrel",
+        "fb_lf_seld",
+        "fb_sf_makrel",
+        "@jig",
+        "@shad"
+      ],
+      "depthM": [
+        1.1,
+        18
+      ],
+      "activity": [
+        1.42,
+        1.7,
+        0.69,
+        0.38,
+        0.81,
+        1.42
+      ],
+      "rainFactor": 1.18,
+      "art": {
+        "plate": "Reef",
+        "tile": 0,
+        "girth": 0.096,
+        "swimSpeed": 1.05,
+        "flat": false,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_green",
+      "name": "大泷六线鱼",
+      "min": 96,
+      "max": 2090,
+      "qualifying": 310,
+      "star": 1240,
+      "blue": 1760,
+      "weight": 30,
+      "lengthK": 0.039,
+      "rarity": 0,
+      "description": "黄绿相间的花纹像海藻投在石头上的影子。沿消波堤一带的明暗交界试钓，亮片沉到半水再开始回收。",
+      "baits": [
+        "@spinner",
+        "spinnerbaits_1118",
+        "spinner_2713",
+        "worm_01",
+        "muckworm",
+        "maggot",
+        "bloodworm",
+        "fb_nereis",
+        "fb_lugworm",
+        "fb_shrimp",
+        "fb_mussel",
+        "fb_scallop",
+        "@shad"
+      ],
+      "depthM": [
+        0.9,
+        12
+      ],
+      "activity": [
+        0.46,
+        1.31,
+        1.43,
+        0.86,
+        1.51,
+        0.79
+      ],
+      "rainFactor": 1.07,
+      "art": {
+        "plate": "Reef",
+        "tile": 1,
+        "girth": 0.083,
+        "swimSpeed": 1.24,
+        "flat": false,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_bass",
+      "name": "中国花鲈",
+      "min": 235,
+      "max": 9200,
+      "qualifying": 850,
+      "star": 4600,
+      "blue": 7200,
+      "weight": 21,
+      "lengthK": 0.043,
+      "rarity": 1,
+      "description": "背侧散落着黑色斑点，身形修长。日出前后守在港口航道迎流的一侧；鱼群追逐小鱼时，匀速收线间或短停。",
+      "baits": [
+        "@spinner",
+        "spinnerbaits_1118",
+        "spinner_2713",
+        "fb_shrimp",
+        "fb_lf_makrel",
+        "fb_lf_seld",
+        "fb_sf_makrel",
+        "fb_squid",
+        "@jig",
+        "@shad"
+      ],
+      "depthM": [
+        1.9,
+        18
+      ],
+      "activity": [
+        0.36,
+        1.52,
+        1.16,
+        0.71,
+        1.51,
+        0.95
+      ],
+      "rainFactor": 1.21,
+      "art": {
+        "plate": "Estuary",
+        "tile": 0,
+        "girth": 0.073,
+        "swimSpeed": 1.31,
+        "flat": false,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_red",
+      "name": "真鲷",
+      "min": 270,
+      "max": 6900,
+      "qualifying": 800,
+      "star": 3400,
+      "blue": 5680,
+      "weight": 14,
+      "lengthK": 0.035,
+      "rarity": 2,
+      "description": "银粉色体侧点缀蓝色亮斑。远处青屿南侧的砾石坡吸引它们觅食。用虾米、鱿鱼肉或扇贝肉贴底搜索。",
+      "baits": [
+        "fb_shrimp",
+        "fb_squid",
+        "fb_mussel",
+        "fb_scallop",
+        "fb_nereis",
+        "fb_lugworm",
+        "fb_lf_makrel",
+        "fb_lf_seld",
+        "fb_sf_makrel",
+        "@jig"
+      ],
+      "depthM": [
+        5.5,
+        26
+      ],
+      "activity": [
+        0.46,
+        1.31,
+        1.43,
+        0.86,
+        1.51,
+        0.79
+      ],
+      "rainFactor": 0.94,
+      "art": {
+        "plate": "Bream",
+        "tile": 0,
+        "girth": 0.097,
+        "swimSpeed": 1.02,
+        "flat": false,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_black",
+      "name": "黑鲷",
+      "min": 156,
+      "max": 4300,
+      "qualifying": 490,
+      "star": 2360,
+      "blue": 3540,
+      "weight": 24,
+      "lengthK": 0.036,
+      "rarity": 1,
+      "description": "银灰色的高背上能辨出几道宽暗带。喜欢在石墙边啄食附着生物，雨后可在西堤外侧用贝肉守钓。",
+      "baits": [
+        "worm_01",
+        "muckworm",
+        "fb_nereis",
+        "fb_lugworm",
+        "fb_shrimp",
+        "fb_mussel",
+        "fb_scallop",
+        "fb_squid"
+      ],
+      "depthM": [
+        1.4,
+        12.2
+      ],
+      "activity": [
+        1.42,
+        1.7,
+        0.69,
+        0.38,
+        0.81,
+        1.42
+      ],
+      "rainFactor": 1.18,
+      "art": {
+        "plate": "Bream",
+        "tile": 1,
+        "girth": 0.099,
+        "swimSpeed": 1.12,
+        "flat": false,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_mullet",
+      "name": "鲻鱼",
+      "min": 181,
+      "max": 3610,
+      "qualifying": 540,
+      "star": 1820,
+      "blue": 2880,
+      "weight": 29,
+      "lengthK": 0.041,
+      "rarity": 0,
+      "description": "体侧有几道细长的纵纹，头钝而平。白天常成群经过背风的沙滩和木桩附近。小钩挂面包或玉米，试钓中上层。",
+      "baits": [
+        "bread",
+        "corn",
+        "porridge_corn",
+        "worm_01",
+        "muckworm",
+        "maggot",
+        "bloodworm",
+        "fb_nereis",
+        "fb_lugworm"
+      ],
+      "depthM": [
+        0.6,
+        6.2
+      ],
+      "activity": [
+        0.38,
+        1.16,
+        1.39,
+        1.19,
+        1.17,
+        0.78
+      ],
+      "rainFactor": 0.99,
+      "art": {
+        "plate": "Estuary",
+        "tile": 1,
+        "girth": 0.086,
+        "swimSpeed": 1.18,
+        "flat": false,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_drum",
+      "name": "黄姑鱼",
+      "min": 105,
+      "max": 3340,
+      "qualifying": 450,
+      "star": 1780,
+      "blue": 2810,
+      "weight": 22,
+      "lengthK": 0.039,
+      "rarity": 0,
+      "description": "腹鳍与尾部泛黄，近看鳞片有柔和的金属光泽。傍晚沿沙底沟边觅食，海沙蚕或虾米都能派上用场。",
+      "baits": [
+        "worm_01",
+        "muckworm",
+        "fb_nereis",
+        "fb_lugworm",
+        "fb_shrimp",
+        "fb_lf_makrel",
+        "fb_lf_seld",
+        "fb_sf_makrel",
+        "@shad"
+      ],
+      "depthM": [
+        2.2,
+        15
+      ],
+      "activity": [
+        1.42,
+        1.7,
+        0.69,
+        0.38,
+        0.81,
+        1.42
+      ],
+      "rainFactor": 1.13,
+      "art": {
+        "plate": "Sciaena",
+        "tile": 0,
+        "girth": 0.084,
+        "swimSpeed": 1.01,
+        "flat": false,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_croaker",
+      "name": "白姑鱼",
+      "min": 81,
+      "max": 1480,
+      "qualifying": 240,
+      "star": 810,
+      "blue": 1270,
+      "weight": 25,
+      "lengthK": 0.041,
+      "rarity": 0,
+      "description": "银白色体侧、浅灰色鳍。鱼群沿沉积泥沙的低洼处巡游，西湾的缓坡尤其适合用小钩和海沙蚕试钓。",
+      "baits": [
+        "maggot",
+        "bloodworm",
+        "worm_01",
+        "muckworm",
+        "fb_shrimp",
+        "fb_nereis",
+        "fb_lugworm",
+        "fb_lf_makrel",
+        "fb_lf_seld",
+        "fb_sf_makrel",
+        "@shad"
+      ],
+      "depthM": [
+        2,
+        14
+      ],
+      "activity": [
+        0.68,
+        0.99,
+        1.3,
+        1.08,
+        1.02,
+        0.91
+      ],
+      "rainFactor": 1.14,
+      "art": {
+        "plate": "Sciaena",
+        "tile": 1,
+        "girth": 0.087,
+        "swimSpeed": 1.04,
+        "flat": false,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_yellow",
+      "name": "小黄鱼",
+      "min": 55,
+      "max": 670,
+      "qualifying": 145,
+      "star": 396,
+      "blue": 538,
+      "weight": 34,
+      "lengthK": 0.043,
+      "rarity": 0,
+      "description": "俗称小黄花。鳞片细密，腹面带浓浓的金黄色。黄昏时向港湾外侧的沙槽抛投，轻提饵再停几秒。",
+      "baits": [
+        "worm_01",
+        "muckworm",
+        "maggot",
+        "bloodworm",
+        "fb_nereis",
+        "fb_lugworm",
+        "fb_shrimp",
+        "fb_lf_makrel",
+        "fb_lf_seld",
+        "fb_sf_makrel"
+      ],
+      "depthM": [
+        2,
+        19
+      ],
+      "activity": [
+        1.42,
+        1.7,
+        0.69,
+        0.38,
+        0.81,
+        1.42
+      ],
+      "rainFactor": 1.09,
+      "art": {
+        "plate": "Current",
+        "tile": 0,
+        "girth": 0.075,
+        "swimSpeed": 1.23,
+        "flat": false,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_spanish",
+      "name": "蓝点马鲛",
+      "min": 540,
+      "max": 15900,
+      "qualifying": 2000,
+      "star": 7960,
+      "blue": 12300,
+      "weight": 12,
+      "lengthK": 0.048,
+      "rarity": 2,
+      "description": "胶东人熟悉的鲅鱼。尖吻、叉尾，游速很快。清晨驾船到外海深水一侧，在成群小鱼附近搜索，注意调整泄力。",
+      "baits": [
+        "@spinner",
+        "spinnerbaits_1118",
+        "spinner_2713",
+        "fb_lf_makrel",
+        "fb_lf_seld",
+        "fb_sf_makrel",
+        "fb_squid",
+        "@jig"
+      ],
+      "depthM": [
+        6,
+        28
+      ],
+      "activity": [
+        0.36,
+        1.52,
+        1.16,
+        0.71,
+        1.51,
+        0.95
+      ],
+      "rainFactor": 0.87,
+      "art": {
+        "plate": "Pelagic",
+        "tile": 0,
+        "girth": 0.058,
+        "swimSpeed": 1.65,
+        "flat": false,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_chub",
+      "name": "鲐鱼",
+      "min": 116,
+      "max": 1500,
+      "qualifying": 320,
+      "star": 840,
+      "blue": 1190,
+      "weight": 29,
+      "lengthK": 0.042,
+      "rarity": 0,
+      "description": "青色背部覆着波浪状深纹。常结群从浮排外经过。以亮片快速搜索中上层，找到鱼群后可换虾米。",
+      "baits": [
+        "@spinner",
+        "spinnerbaits_1118",
+        "spinner_2713",
+        "fb_lf_makrel",
+        "fb_lf_seld",
+        "fb_sf_makrel",
+        "fb_squid",
+        "fb_shrimp",
+        "fb_nereis",
+        "fb_lugworm",
+        "@jig"
+      ],
+      "depthM": [
+        2.7,
+        24
+      ],
+      "activity": [
+        0.46,
+        1.31,
+        1.43,
+        0.86,
+        1.51,
+        0.79
+      ],
+      "rainFactor": 0.94,
+      "art": {
+        "plate": "Pelagic",
+        "tile": 1,
+        "girth": 0.073,
+        "swimSpeed": 1.52,
+        "flat": false,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_herring",
+      "name": "太平洋鲱",
+      "min": 82,
+      "max": 779,
+      "qualifying": 205,
+      "star": 438,
+      "blue": 626,
+      "weight": 27,
+      "lengthK": 0.045,
+      "rarity": 0,
+      "description": "青灰色背部下方是一整片明亮的银鳞。在浮排旁观察水面，晨昏可用小亮片或小块虾米搜索鱼群。",
+      "baits": [
+        "@spinner",
+        "spinnerbaits_1118",
+        "spinner_2713",
+        "maggot",
+        "bloodworm",
+        "fb_nereis",
+        "fb_lugworm",
+        "fb_shrimp"
+      ],
+      "depthM": [
+        1.8,
+        18
+      ],
+      "activity": [
+        0.36,
+        1.52,
+        1.16,
+        0.71,
+        1.51,
+        0.95
+      ],
+      "rainFactor": 1.02,
+      "art": {
+        "plate": "Current",
+        "tile": 1,
+        "girth": 0.062,
+        "swimSpeed": 1.53,
+        "flat": false,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_olive",
+      "name": "褐牙鲆",
+      "min": 265,
+      "max": 10900,
+      "qualifying": 1100,
+      "star": 5300,
+      "blue": 8550,
+      "weight": 15,
+      "lengthK": 0.04,
+      "rarity": 2,
+      "description": "两眼偏向同一侧，橄榄褐色的有眼面布满斑点。它伏在沙泥中等待猎物经过，在东湾深浅交界用小鱼片贴底移动。",
+      "baits": [
+        "@spinner",
+        "spinnerbaits_1118",
+        "spinner_2713",
+        "fb_lf_makrel",
+        "fb_lf_seld",
+        "fb_sf_makrel",
+        "fb_shrimp",
+        "fb_squid",
+        "fb_nereis",
+        "fb_lugworm",
+        "@jig",
+        "@shad"
+      ],
+      "depthM": [
+        3.3,
+        25
+      ],
+      "activity": [
+        0.36,
+        1.52,
+        1.16,
+        0.71,
+        1.51,
+        0.95
+      ],
+      "rainFactor": 1.03,
+      "art": {
+        "plate": "Shoal",
+        "tile": 0,
+        "girth": 0.04,
+        "swimSpeed": 1.22,
+        "flat": true,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_stone",
+      "name": "石鲽",
+      "min": 137,
+      "max": 2760,
+      "qualifying": 405,
+      "star": 1420,
+      "blue": 2260,
+      "weight": 19,
+      "lengthK": 0.037,
+      "rarity": 1,
+      "description": "体表的硬突与斑纹很像海底碎石。在沙砾与岩石交错的地带，用海沙蠋或贝肉慢慢探底。",
+      "baits": [
+        "worm_01",
+        "muckworm",
+        "fb_nereis",
+        "fb_lugworm",
+        "fb_shrimp",
+        "fb_mussel",
+        "fb_scallop",
+        "fb_squid",
+        "@shad"
+      ],
+      "depthM": [
+        1.7,
+        19
+      ],
+      "activity": [
+        0.68,
+        0.99,
+        1.3,
+        1.08,
+        1.02,
+        0.91
+      ],
+      "rainFactor": 1.15,
+      "art": {
+        "plate": "Shoal",
+        "tile": 1,
+        "girth": 0.037,
+        "swimSpeed": 1,
+        "flat": true,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_marble",
+      "name": "黄盖鲽",
+      "min": 99,
+      "max": 1920,
+      "qualifying": 305,
+      "star": 1110,
+      "blue": 1680,
+      "weight": 23,
+      "lengthK": 0.039,
+      "rarity": 0,
+      "description": "黄褐色的有眼面与沙地颜色相近，鳍的边缘带浅黄。退到松林钓台边，朝沙脊外侧投一小块虾米。",
+      "baits": [
+        "maggot",
+        "bloodworm",
+        "fb_nereis",
+        "fb_lugworm",
+        "fb_shrimp",
+        "fb_mussel",
+        "fb_scallop",
+        "worm_01",
+        "muckworm",
+        "@shad"
+      ],
+      "depthM": [
+        1.3,
+        16
+      ],
+      "activity": [
+        0.68,
+        0.99,
+        1.3,
+        1.08,
+        1.02,
+        0.91
+      ],
+      "rainFactor": 1.06,
+      "art": {
+        "plate": "Sand",
+        "tile": 0,
+        "girth": 0.035,
+        "swimSpeed": 0.93,
+        "flat": true,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_gurnard",
+      "name": "短鳍红娘鱼",
+      "min": 78,
+      "max": 1350,
+      "qualifying": 240,
+      "star": 768,
+      "blue": 1150,
+      "weight": 21,
+      "lengthK": 0.042,
+      "rarity": 1,
+      "description": "胸鳍展开时犹如一双带蓝边的翅膀。白天常沿沙坡寻找小型猎物，外礁南侧可试鱿鱼肉或亮片。",
+      "baits": [
+        "fb_nereis",
+        "fb_lugworm",
+        "fb_shrimp",
+        "fb_squid",
+        "@spinner",
+        "spinnerbaits_1118",
+        "spinner_2713",
+        "fb_lf_makrel",
+        "fb_lf_seld",
+        "fb_sf_makrel",
+        "@jig"
+      ],
+      "depthM": [
+        3,
+        23
+      ],
+      "activity": [
+        0.38,
+        1.16,
+        1.39,
+        1.19,
+        1.17,
+        0.78
+      ],
+      "rainFactor": 0.92,
+      "art": {
+        "plate": "Sand",
+        "tile": 1,
+        "girth": 0.08,
+        "swimSpeed": 1.19,
+        "flat": false,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_flathead",
+      "name": "鲬鱼",
+      "min": 155,
+      "max": 3960,
+      "qualifying": 550,
+      "star": 1960,
+      "blue": 3300,
+      "weight": 19,
+      "lengthK": 0.046,
+      "rarity": 1,
+      "description": "当地也叫辫子鱼。宽扁的头部向后收成细尾，常贴底伏击小鱼。沿沙槽边用亮片跳底，停顿时要留意竿尖。",
+      "baits": [
+        "worm_01",
+        "muckworm",
+        "@spinner",
+        "spinnerbaits_1118",
+        "spinner_2713",
+        "fb_shrimp",
+        "fb_nereis",
+        "fb_lugworm",
+        "fb_lf_makrel",
+        "fb_lf_seld",
+        "fb_sf_makrel",
+        "@jig",
+        "@shad"
+      ],
+      "depthM": [
+        1.3,
+        16
+      ],
+      "activity": [
+        0.36,
+        1.52,
+        1.16,
+        0.71,
+        1.51,
+        0.95
+      ],
+      "rainFactor": 1.02,
+      "art": {
+        "plate": "Channel",
+        "tile": 0,
+        "girth": 0.086,
+        "swimSpeed": 1.24,
+        "flat": false,
+        "right": true
+      }
+    },
+    {
+      "id": "qy_conger",
+      "name": "星康吉鳗",
+      "min": 163,
+      "max": 3580,
+      "qualifying": 570,
+      "star": 1800,
+      "blue": 2910,
+      "weight": 17,
+      "lengthK": 0.075,
+      "rarity": 1,
+      "description": "深色身体两侧排着细小的白点。入夜后从礁石缝隙游出，在堤根和外礁的背浪面挂鱿鱼肉或鲭鱼片守钓。",
+      "baits": [
+        "worm_01",
+        "muckworm",
+        "fb_nereis",
+        "fb_lugworm",
+        "fb_lf_makrel",
+        "fb_lf_seld",
+        "fb_sf_makrel",
+        "fb_squid"
+      ],
+      "depthM": [
+        2.2,
+        25
+      ],
+      "activity": [
+        1.84,
+        1.57,
+        0.42,
+        0.17,
+        0.39,
+        1.87
+      ],
+      "rainFactor": 1.19,
+      "art": {
+        "plate": "Channel",
+        "tile": 1,
+        "girth": 0.036,
+        "swimSpeed": 0.91,
+        "flat": false,
+        "right": true
+      }
+    }
+  ],
+  "nativeFish": [
+    {
+      "id": "turbot",
+      "name": "大菱鲆",
+      "weight": 12,
+      "depthM": [
+        3,
+        28
+      ],
+      "activity": [
+        0.68,
+        0.99,
+        1.3,
+        1.08,
+        1.02,
+        0.91
+      ],
+      "rainFactor": 1
+    },
+    {
+      "id": "katran",
+      "name": "白斑角鲨",
+      "weight": 5,
+      "depthM": [
+        8,
+        30
+      ],
+      "activity": [
+        1.84,
+        1.57,
+        0.42,
+        0.17,
+        0.39,
+        1.87
+      ],
+      "rainFactor": 1.07
+    },
+    {
+      "id": "sea_kambala",
+      "name": "鲽鱼",
+      "weight": 15,
+      "depthM": [
+        1,
+        21
+      ],
+      "activity": [
+        0.68,
+        0.99,
+        1.3,
+        1.08,
+        1.02,
+        0.91
+      ],
+      "rainFactor": 1.03
+    },
+    {
+      "id": "c_squid",
+      "name": "欧洲鱿鱼",
+      "weight": 8,
+      "depthM": [
+        4,
+        24
+      ],
+      "activity": [
+        1.84,
+        1.57,
+        0.42,
+        0.17,
+        0.39,
+        1.87
+      ],
+      "rainFactor": 1.08
+    },
+    {
+      "id": "makrel",
+      "name": "大西洋鲭",
+      "weight": 16,
+      "depthM": [
+        3,
+        26
+      ],
+      "activity": [
+        0.46,
+        1.31,
+        1.43,
+        0.86,
+        1.51,
+        0.79
+      ],
+      "rainFactor": 0.93
+    },
+    {
+      "id": "sardina_p",
+      "name": "沙丁鱼",
+      "weight": 18,
+      "depthM": [
+        1,
+        15
+      ],
+      "activity": [
+        0.36,
+        1.52,
+        1.16,
+        0.71,
+        1.51,
+        0.95
+      ],
+      "rainFactor": 0.95
+    },
+    {
+      "id": "s_saurus",
+      "name": "竹刀鱼",
+      "weight": 11,
+      "depthM": [
+        3.5,
+        27
+      ],
+      "activity": [
+        0.46,
+        1.31,
+        1.43,
+        0.86,
+        1.51,
+        0.79
+      ],
+      "rainFactor": 0.9
+    },
+    {
+      "id": "zoarces_v",
+      "name": "绵鳚",
+      "weight": 10,
+      "depthM": [
+        0.7,
+        10
+      ],
+      "activity": [
+        1.84,
+        1.57,
+        0.42,
+        0.17,
+        0.39,
+        1.87
+      ],
+      "rainFactor": 1.16
+    }
+  ],
+  "weatherColumns": [
+    "早晨低温°C",
+    "午后高温°C",
+    "云量",
+    "降雨",
+    "雷暴",
+    "最大风速km/h",
+    "风向序号",
+    "晨雾",
+    "水温档"
+  ],
+  "weather": [
+    [
+      16,
+      23,
+      0.13,
+      0,
+      0,
+      12,
+      2,
+      0.1,
+      2
+    ],
+    [
+      18,
+      22,
+      0.7,
+      0.27,
+      0,
+      16,
+      1,
+      0.38,
+      2
+    ],
+    [
+      16,
+      21,
+      0.38,
+      0,
+      0,
+      18,
+      3,
+      0.12,
+      2
+    ],
+    [
+      15,
+      20,
+      0.96,
+      0.82,
+      0.22,
+      26,
+      4,
+      0.22,
+      2
+    ],
+    [
+      15,
+      21,
+      0.58,
+      0.1,
+      0,
+      20,
+      6,
+      0.28,
+      2
+    ],
+    [
+      17,
+      24,
+      0.06,
+      0,
+      0,
+      9,
+      0,
+      0.42,
+      2
+    ],
+    [
+      18,
+      24,
+      0.3,
+      0,
+      0,
+      15,
+      2,
+      0.11,
+      2
+    ]
+  ]
+}

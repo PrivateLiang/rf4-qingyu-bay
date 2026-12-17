@@ -1,0 +1,9 @@
+[
+  {"title":"轻型路亚","zone":"pier","parts":["spin","reel","mono","spinner"],"note":"从北栈桥起步，用轻亮片沿桩外侧扇形搜索。"},
+  {"title":"手竿浮钓","zone":"pine","parts":["pole","mono","float","hook","worm"],"note":"在渔排近脚试漂，先找底，再把蚯蚓调到离底一小段。"},
+  {"title":"防波堤纺车","zone":"beach","parts":["spn2","reel3","braid","blink"],"note":"沿西堤仰角平抛，收线时让亮片掠过沙滩外沿。"},
+  {"title":"枪柄路亚","zone":"clam","parts":["cast","low","braid","blink"],"note":"在东侧钓台沿岸礁斜抛，变速收线。"},
+  {"title":"飞德沉底","zone":"clam","parts":["feed","reel3","mono2","pear","hook","worm"],"note":"装梨形坠和单钩，向蛤蜊湾钓台正前方抛投。"},
+  {"title":"船钓铁板","zone":"channel","parts":["sea","heavy","cord","shock","jig"],"note":"停船后上甲板，在航道侧面垂直提放铁板。"},
+  {"title":"双钩海底钓","zone":"shelf","parts":["boat","troll","cord","shock","seasink","dropper","dropper","marine","marine","squid"],"note":"先接减震引线和船坠。两根海洋引线各装一个钩，从同一包鱿鱼条各取一份。"}
+]

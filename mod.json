@@ -1,0 +1,39 @@
+{
+  "id": "fieldlab.qingyu",
+  "name": "威海 · 青屿湾",
+  "version": "0.7.0",
+  "apiVersion": "0.9.0",
+  "gameVersion": "4.0.25034",
+  "scope": "player",
+  "enabled": true,
+  "dependencies": [],
+  "client": {
+    "enabled": true,
+    "runtime": "declarative",
+    "contentFiles": [
+      "content/tackle.json",
+      "content/island.json"
+    ],
+    "capabilities": [
+      "content.items",
+      "content.maps",
+      "content.fish",
+      "content.assets"
+    ]
+  },
+  "server": {
+    "enabled": true,
+    "required": false,
+    "runtime": "none",
+    "protocol": "ofcm.mod.v1",
+    "contentFiles": [
+      "content/tackle.json",
+      "content/island.json"
+    ],
+    "capabilities": [
+      "content.items",
+      "content.maps",
+      "content.fish"
+    ]
+  }
+}

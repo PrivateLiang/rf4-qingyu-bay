@@ -1,0 +1,4516 @@
+{
+  "content": [
+    {
+      "id": "fieldlab.qingyu.art.QuaySpin",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayspin.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayReel",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayreel.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySpool",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayspool.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.Glow",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/glow.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.Tip",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/tip.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.Spinner",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/spinner.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayPole",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaypole.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySpn2",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayspn2.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayCast",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaycast.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayFeed",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayfeed.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySea",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaysea.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayBoat",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayboat.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayReel3",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayreel3.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayReel3spool",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayreel3spool.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayLow",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaylow.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayLowspool",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaylowspool.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayTroll",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaytroll.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayTrollspool",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaytrollspool.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayHeavy",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayheavy.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayHeavyspool",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayheavyspool.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayMono",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaymono.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayMono2",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaymono2.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayBraid",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaybraid.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayCord",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaycord.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayFluoro",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayfluoro.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayHook",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayhook.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayFine",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayfine.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayMarine",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaymarine.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayLeader",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayleader.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayTrail",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaytrail.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayShock",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayshock.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayDropper",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaydropper.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySwivel",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayswivel.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayWire",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaywire.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayBlink",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayblink.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayJig",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayjig.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayShad",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayshad.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayBob",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaybob.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayPear",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaypear.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySeasink",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayseasink.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayBasket",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaybasket.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayBell",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaybell.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayFloatcast",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayfloatcast.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayMix",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaymix.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayNet",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaynet.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayWorm",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayworm.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayClam",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayclam.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayRag",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayrag.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayLug",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaylug.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayKrill",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaykrill.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySquid",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaysquid.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayMackerel",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaymackerel.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayHerring",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayherring.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayBun",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaybun.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayDumpling",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaydumpling.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySoup",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaysoup.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayApple",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayapple.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayEgg",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayegg.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayCake",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaycake.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayTea",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaytea.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayCoffee",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaycoffee.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayCocoa",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaycocoa.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayPliers",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaypliers.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayPot",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaypot.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayKettle",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaykettle.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayPan",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaypan.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySandpaper",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaysandpaper.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayPaint",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaypaint.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayMetal",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaymetal.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySteel",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaysteel.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayTimber",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaytimber.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayWood",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaywood.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayMatches",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaymatches.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySpinIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayspinicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayReelIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayreelicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySpoolIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayspoolicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.GlowIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/glowicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.SpinnerIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/spinnericon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayPoleIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaypoleicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySpn2Icon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayspn2icon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayCastIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaycasticon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayFeedIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayfeedicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySeaIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayseaicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayBoatIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayboaticon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayReel3Icon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayreel3icon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayReel3spoolIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayreel3spoolicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayLowIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaylowicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayLowspoolIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaylowspoolicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayTrollIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaytrollicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayTrollspoolIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaytrollspoolicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayHeavyIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayheavyicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayHeavyspoolIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayheavyspoolicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayMonoIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaymonoicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayMono2Icon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaymono2icon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayBraidIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaybraidicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayCordIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaycordicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayFluoroIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayfluoroicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayHookIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayhookicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayFineIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayfineicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayMarineIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaymarineicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayLeaderIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayleadericon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayTrailIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaytrailicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayShockIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayshockicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayDropperIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaydroppericon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySwivelIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayswivelicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayWireIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaywireicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayBlinkIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayblinkicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayJigIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayjigicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayShadIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayshadicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayBobIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaybobicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayPearIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaypearicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySeasinkIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayseasinkicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayBasketIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaybasketicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayBellIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaybellicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayFloatcastIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayfloatcasticon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayMixIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaymixicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayNetIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayneticon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayWormIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaywormicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayClamIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayclamicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayRagIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayragicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayLugIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaylugicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayKrillIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaykrillicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySquidIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaysquidicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayMackerelIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaymackerelicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayHerringIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayherringicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayBunIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaybunicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayDumplingIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaydumplingicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySoupIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaysoupicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayAppleIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayappleicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayEggIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayeggicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayCakeIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaycakeicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayTeaIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quayteaicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayCoffeeIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaycoffeeicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayCocoaIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaycocoaicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayPliersIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaypliersicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayPotIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaypoticon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayKettleIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaykettleicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayPanIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaypanicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySandpaperIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaysandpapericon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayPaintIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaypainticon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayMetalIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaymetalicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuaySteelIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaysteelicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayTimberIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaytimbericon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayWoodIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaywoodicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.QuayMatchesIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/quaymatchesicon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.spin",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.spin",
+      "displayName": "青屿 · 礁影 S60L",
+      "templateSystemId": "spin_10001_S60L",
+      "itemFamilyKey": "ef_corona",
+      "brandKey": "express_fishing",
+      "categoryId": 3,
+      "properties": {
+        "slot": "spin",
+        "manufacturer": "青屿渔具社",
+        "description": "1 级 · 1.8 米轻型纺车竿。配海风 2000、主线和 6 克亮片。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "wearFinish": "spin_10001_s60L_blank_mat:#63CCFA",
+        "inventoryIcon": "fieldlab.qingyu.art.QuaySpinIcon",
+        "previewModel": "fieldlab.qingyu.art.QuaySpin",
+        "shopIcon": "fieldlab.qingyu.art.QuaySpinIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuaySpin",
+        "fieldlab.qingyu.art.QuaySpinIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.reel",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.reel",
+      "displayName": "青屿 · 海风 2000",
+      "templateSystemId": "spin_5820",
+      "itemFamilyKey": "ef_spark_2",
+      "brandKey": "express_fishing",
+      "categoryId": 6,
+      "properties": {
+        "slot": "reel",
+        "manufacturer": "青屿渔具社",
+        "description": "1 级 · 纺车轮，出厂已装蓝湾 2000 线杯。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "wearFinish": "spin_5820_mat:#90C9FF",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayReelIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayReel",
+        "shopIcon": "fieldlab.qingyu.art.QuayReelIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "dlfjnokncfl": {
+          "nhjofmmmngl": "fieldlab.qingyu.spool",
+          "mgkfaekpnoj": 8
+        }
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayReel",
+        "fieldlab.qingyu.art.QuayReelIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.spool",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.spool",
+      "displayName": "青屿 · 蓝湾 2000",
+      "templateSystemId": "ef_spool_spark200011",
+      "itemFamilyKey": "",
+      "brandKey": "express_fishing",
+      "categoryId": 8,
+      "properties": {
+        "slot": "spool",
+        "manufacturer": "青屿渔具社",
+        "description": "海风 2000 随轮线杯。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuaySpoolIcon",
+        "previewSource": "standalone",
+        "installedIn": "fieldlab.qingyu.reel",
+        "previewModel": "fieldlab.qingyu.art.QuaySpool",
+        "shopIcon": "fieldlab.qingyu.art.QuaySpoolIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuaySpool",
+        "fieldlab.qingyu.art.QuaySpoolIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.float",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.float",
+      "displayName": "青屿 · 流萤 0.95",
+      "templateSystemId": "bob_25164",
+      "itemFamilyKey": "ef_bob_original",
+      "brandKey": "express_fishing",
+      "categoryId": 28,
+      "properties": {
+        "slot": "float",
+        "manufacturer": "青屿渔具社",
+        "description": "1 级 · 固定浮漂钓组，配手竿、主线、鱼钩和鱼饵。",
+        "inventoryIcon": "fieldlab.qingyu.art.GlowIcon",
+        "previewModel": "fieldlab.qingyu.art.Glow",
+        "shopIcon": "fieldlab.qingyu.art.GlowIcon",
+        "previewEffect": "fieldlab.qingyu.art.Tip"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.Glow",
+        "fieldlab.qingyu.art.GlowIcon",
+        "fieldlab.qingyu.art.Tip"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.spinner",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.spinner",
+      "displayName": "青屿 · 银梭 6 g",
+      "templateSystemId": "spinnerbaits_1118",
+      "itemFamilyKey": "syb_dragonfly_bell_2",
+      "brandKey": "syberia",
+      "categoryId": 17,
+      "properties": {
+        "slot": "lure",
+        "manufacturer": "青屿渔具社",
+        "description": "1 级 · 旋转亮片，配 2–10 克纺车竿，缓慢匀速回收。",
+        "inventoryIcon": "fieldlab.qingyu.art.SpinnerIcon",
+        "previewModel": "fieldlab.qingyu.art.Spinner",
+        "shopIcon": "fieldlab.qingyu.art.SpinnerIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.Spinner",
+        "fieldlab.qingyu.art.SpinnerIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.pole",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.pole",
+      "displayName": "浅滩·潮生 4.8",
+      "templateSystemId": "tele_10012_tl16",
+      "itemFamilyKey": "ef_telestick",
+      "brandKey": "express_fishing",
+      "categoryId": 3,
+      "properties": {
+        "slot": "pole",
+        "manufacturer": "青屿渔具社",
+        "description": "4.8 米手竿，适合在港内静水用固定浮漂找底。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "wearFinish": "match_10012_tl16_knees_mat:#91C3F1",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayPoleIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayPole",
+        "shopIcon": "fieldlab.qingyu.art.QuayPoleIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayPole",
+        "fieldlab.qingyu.art.QuayPoleIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.spn2",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.spn2",
+      "displayName": "礁影·防波堤 S60MH",
+      "templateSystemId": "spin_10001_S60MH",
+      "itemFamilyKey": "ef_corona",
+      "brandKey": "express_fishing",
+      "categoryId": 3,
+      "properties": {
+        "slot": "spin",
+        "manufacturer": "青屿渔具社",
+        "description": "中重型纺车竿，用于堤头抛投较重的拟饵。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "wearFinish": "spin_10001_s60mh_blank_mat:#FF997D",
+        "inventoryIcon": "fieldlab.qingyu.art.QuaySpn2Icon",
+        "previewModel": "fieldlab.qingyu.art.QuaySpn2",
+        "shopIcon": "fieldlab.qingyu.art.QuaySpn2Icon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuaySpn2",
+        "fieldlab.qingyu.art.QuaySpn2Icon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.cast",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.cast",
+      "displayName": "凌波·礁下 C60MH",
+      "templateSystemId": "cast_10006_C60MH",
+      "itemFamilyKey": "ef_corona_cst",
+      "brandKey": "express_fishing",
+      "categoryId": 3,
+      "properties": {
+        "slot": "cast",
+        "manufacturer": "青屿渔具社",
+        "description": "枪柄路亚竿，搭配低轮廓水滴轮，在岸礁边缘搜索。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "wearFinish": "cast_10006_c60mh:#67E4D6",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayCastIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayCast",
+        "shopIcon": "fieldlab.qingyu.art.QuayCastIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayCast",
+        "fieldlab.qingyu.art.QuayCastIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.feed",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.feed",
+      "displayName": "照潮·港湾 FD100",
+      "templateSystemId": "feeder_10053_FD100",
+      "itemFamilyKey": "ef_sorento",
+      "brandKey": "express_fishing",
+      "categoryId": 3,
+      "properties": {
+        "slot": "feeder",
+        "manufacturer": "青屿渔具社",
+        "description": "飞德沉底竿，适合缓流中使用饵笼或配重。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "wearFinish": "feeder_10053_FD100_mat:#BDA5F4",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayFeedIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayFeed",
+        "shopIcon": "fieldlab.qingyu.art.QuayFeedIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayFeed",
+        "fieldlab.qingyu.art.QuayFeedIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.sea",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.sea",
+      "displayName": "远礁·贯潮 88",
+      "templateSystemId": "pilkr_10208_fu88",
+      "itemFamilyKey": "wta_Saltmaster",
+      "brandKey": "wta",
+      "categoryId": 3,
+      "properties": {
+        "slot": "pilker",
+        "manufacturer": "青屿渔具社",
+        "description": "海钓铁板竿。搭配鼓式海轮，适合从船舷向深水垂直下放拟饵。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "wearFinish": "pilkr_10212__mat:#71BDF4",
+        "inventoryIcon": "fieldlab.qingyu.art.QuaySeaIcon",
+        "previewModel": "fieldlab.qingyu.art.QuaySea",
+        "shopIcon": "fieldlab.qingyu.art.QuaySeaIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuaySea",
+        "fieldlab.qingyu.art.QuaySeaIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.boat",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.boat",
+      "displayName": "远礁·听涛 70",
+      "templateSystemId": "boatr_10213_012",
+      "itemFamilyKey": "wta_Fjordmaster",
+      "brandKey": "wta",
+      "categoryId": 3,
+      "properties": {
+        "slot": "boat",
+        "manufacturer": "青屿渔具社",
+        "description": "近海船钓竿，搭配传统海轮、海钩和切段鱼饵。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "wearFinish": "boatr_10213_012_mat:#FF7762",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayBoatIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayBoat",
+        "shopIcon": "fieldlab.qingyu.art.QuayBoatIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayBoat",
+        "fieldlab.qingyu.art.QuayBoatIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.reel3",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.reel3",
+      "displayName": "退潮·岬角 3000",
+      "templateSystemId": "spin_5823",
+      "itemFamilyKey": "ef_libra_2",
+      "brandKey": "express_fishing",
+      "categoryId": 6,
+      "properties": {
+        "slot": "reel",
+        "manufacturer": "青屿渔具社",
+        "description": "纺车轮，已装岬角 3000 线杯。适合防波堤路亚和飞德竿。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "wearFinish": "spin_5823_mat:#DFE5E9",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayReel3Icon",
+        "previewModel": "fieldlab.qingyu.art.QuayReel3",
+        "shopIcon": "fieldlab.qingyu.art.QuayReel3Icon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "dlfjnokncfl": {
+          "nhjofmmmngl": "fieldlab.qingyu.reel3spool",
+          "mgkfaekpnoj": 8
+        }
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayReel3",
+        "fieldlab.qingyu.art.QuayReel3Icon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.reel3spool",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.reel3spool",
+      "displayName": "退潮·岬角 3000 线杯",
+      "templateSystemId": "ef_spool_libra3000s_200014",
+      "itemFamilyKey": "",
+      "brandKey": "express_fishing",
+      "categoryId": 8,
+      "properties": {
+        "slot": "spool",
+        "manufacturer": "青屿渔具社",
+        "description": "退潮·岬角 3000 专用线杯。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayReel3spoolIcon",
+        "previewSource": "standalone",
+        "installedIn": "fieldlab.qingyu.reel3",
+        "previewModel": "fieldlab.qingyu.art.QuayReel3spool",
+        "shopIcon": "fieldlab.qingyu.art.QuayReel3spoolIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayReel3spool",
+        "fieldlab.qingyu.art.QuayReel3spoolIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.low",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.low",
+      "displayName": "凌波·黄海 LP",
+      "templateSystemId": "bclp_5338",
+      "itemFamilyKey": "ef_profisher",
+      "brandKey": "express_fishing",
+      "categoryId": 6,
+      "properties": {
+        "slot": "reel",
+        "manufacturer": "青屿渔具社",
+        "description": "低轮廓水滴轮，配枪柄竿和黄海线杯。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "wearFinish": "bclp_5338_mat:#65D8D0",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayLowIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayLow",
+        "shopIcon": "fieldlab.qingyu.art.QuayLowIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "dlfjnokncfl": {
+          "nhjofmmmngl": "fieldlab.qingyu.lowspool",
+          "mgkfaekpnoj": 8
+        }
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayLow",
+        "fieldlab.qingyu.art.QuayLowIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.lowspool",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.lowspool",
+      "displayName": "凌波·黄海 LP 线杯",
+      "templateSystemId": "ef_spool_lp_profisher",
+      "itemFamilyKey": "",
+      "brandKey": "express_fishing",
+      "categoryId": 8,
+      "properties": {
+        "slot": "spool",
+        "manufacturer": "青屿渔具社",
+        "description": "凌波·黄海 LP 专用线杯。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayLowspoolIcon",
+        "previewSource": "standalone",
+        "installedIn": "fieldlab.qingyu.low",
+        "previewModel": "fieldlab.qingyu.art.QuayLowspool",
+        "shopIcon": "fieldlab.qingyu.art.QuayLowspoolIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayLowspool",
+        "fieldlab.qingyu.art.QuayLowspoolIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.troll",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.troll",
+      "displayName": "远礁·乘风 10",
+      "templateSystemId": "conv_5208",
+      "itemFamilyKey": "ef_winner_troll",
+      "brandKey": "express_fishing",
+      "categoryId": 6,
+      "properties": {
+        "slot": "reel",
+        "manufacturer": "青屿渔具社",
+        "description": "传统鼓式海轮，已装乘风 10 线杯，适合近岸船钓。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "wearFinish": "conv_5208_mat:#9ACAF0",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayTrollIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayTroll",
+        "shopIcon": "fieldlab.qingyu.art.QuayTrollIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "dlfjnokncfl": {
+          "nhjofmmmngl": "fieldlab.qingyu.trollspool",
+          "mgkfaekpnoj": 8
+        }
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayTroll",
+        "fieldlab.qingyu.art.QuayTrollIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.trollspool",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.trollspool",
+      "displayName": "远礁·乘风 10 线杯",
+      "templateSystemId": "ef_spool_winTroll10",
+      "itemFamilyKey": "",
+      "brandKey": "express_fishing",
+      "categoryId": 8,
+      "properties": {
+        "slot": "spool",
+        "manufacturer": "青屿渔具社",
+        "description": "远礁·乘风 10 专用线杯。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayTrollspoolIcon",
+        "previewSource": "standalone",
+        "installedIn": "fieldlab.qingyu.troll",
+        "previewModel": "fieldlab.qingyu.art.QuayTrollspool",
+        "shopIcon": "fieldlab.qingyu.art.QuayTrollspoolIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayTrollspool",
+        "fieldlab.qingyu.art.QuayTrollspoolIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.heavy",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.heavy",
+      "displayName": "远礁·乘风 20",
+      "templateSystemId": "conv_5209",
+      "itemFamilyKey": "ef_winner_troll",
+      "brandKey": "express_fishing",
+      "categoryId": 6,
+      "properties": {
+        "slot": "reel",
+        "manufacturer": "青屿渔具社",
+        "description": "传统鼓式海轮，已装乘风 20 线杯，用于较深水层。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "wearFinish": "conv_5209_mat:#FFF0B3",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayHeavyIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayHeavy",
+        "shopIcon": "fieldlab.qingyu.art.QuayHeavyIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "dlfjnokncfl": {
+          "nhjofmmmngl": "fieldlab.qingyu.heavyspool",
+          "mgkfaekpnoj": 8
+        }
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayHeavy",
+        "fieldlab.qingyu.art.QuayHeavyIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.heavyspool",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.heavyspool",
+      "displayName": "远礁·乘风 20 线杯",
+      "templateSystemId": "ef_spool_winTroll20",
+      "itemFamilyKey": "",
+      "brandKey": "express_fishing",
+      "categoryId": 8,
+      "properties": {
+        "slot": "spool",
+        "manufacturer": "青屿渔具社",
+        "description": "远礁·乘风 20 专用线杯。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayHeavyspoolIcon",
+        "previewSource": "standalone",
+        "installedIn": "fieldlab.qingyu.heavy",
+        "previewModel": "fieldlab.qingyu.art.QuayHeavyspool",
+        "shopIcon": "fieldlab.qingyu.art.QuayHeavyspoolIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayHeavyspool",
+        "fieldlab.qingyu.art.QuayHeavyspoolIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.mono",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.mono",
+      "displayName": "潮光·尼龙 7 lb",
+      "templateSystemId": "mono_15065",
+      "itemFamilyKey": "ef_super_line",
+      "brandKey": "express_fishing",
+      "categoryId": 11,
+      "properties": {
+        "slot": "line",
+        "manufacturer": "青屿渔具社",
+        "description": "岸钓尼龙主线，适合手竿和轻型纺车轮。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayMonoIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayMono",
+        "shopIcon": "fieldlab.qingyu.art.QuayMonoIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayMono",
+        "fieldlab.qingyu.art.QuayMonoIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.mono2",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.mono2",
+      "displayName": "潮光·尼龙 5 lb",
+      "templateSystemId": "mono_15064",
+      "itemFamilyKey": "ef_super_line",
+      "brandKey": "express_fishing",
+      "categoryId": 11,
+      "properties": {
+        "slot": "line",
+        "manufacturer": "青屿渔具社",
+        "description": "柔软细线，适合静水小钩细漂。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayMono2Icon",
+        "previewModel": "fieldlab.qingyu.art.QuayMono2",
+        "shopIcon": "fieldlab.qingyu.art.QuayMono2Icon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayMono2",
+        "fieldlab.qingyu.art.QuayMono2Icon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.braid",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.braid",
+      "displayName": "远礁·青绿编织 20 lb",
+      "templateSystemId": "braid_15144",
+      "itemFamilyKey": "devilbraid_green",
+      "brandKey": "simmons",
+      "categoryId": 11,
+      "properties": {
+        "slot": "line",
+        "manufacturer": "青屿渔具社",
+        "description": "用于礁区搜索的编织主线，适合搭配前导线。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayBraidIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayBraid",
+        "shopIcon": "fieldlab.qingyu.art.QuayBraidIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayBraid",
+        "fieldlab.qingyu.art.QuayBraidIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.cord",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.cord",
+      "displayName": "乘风·深水编织 120 lb",
+      "templateSystemId": "braid_15151",
+      "itemFamilyKey": "devilbraid_green",
+      "brandKey": "simmons",
+      "categoryId": 11,
+      "properties": {
+        "slot": "line",
+        "manufacturer": "青屿渔具社",
+        "description": "船钓编织线，装线前留意线杯容量和整套钓组的承载能力。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayCordIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayCord",
+        "shopIcon": "fieldlab.qingyu.art.QuayCordIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayCord",
+        "fieldlab.qingyu.art.QuayCordIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.fluoro",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.fluoro",
+      "displayName": "透湾·氟碳 4 lb",
+      "templateSystemId": "fluoro_15324",
+      "itemFamilyKey": "syb_finefluor100",
+      "brandKey": "syberia",
+      "categoryId": 11,
+      "properties": {
+        "slot": "line",
+        "manufacturer": "青屿渔具社",
+        "description": "100 米氟碳线，用于清水细线作钓。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayFluoroIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayFluoro",
+        "shopIcon": "fieldlab.qingyu.art.QuayFluoroIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayFluoro",
+        "fieldlab.qingyu.art.QuayFluoroIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.hook",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.hook",
+      "displayName": "浅滩·袖形钩 12",
+      "templateSystemId": "orig_20008_12",
+      "itemFamilyKey": "ef_stinger",
+      "brandKey": "express_fishing",
+      "categoryId": 12,
+      "properties": {
+        "slot": "hook",
+        "manufacturer": "青屿渔具社",
+        "description": "小号单钩，适合沙蚕段、蚯蚓与小虾。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayHookIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayHook",
+        "shopIcon": "fieldlab.qingyu.art.QuayHookIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayHook",
+        "fieldlab.qingyu.art.QuayHookIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.fine",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.fine",
+      "displayName": "浅滩·细钩 16",
+      "templateSystemId": "orig_20008_16",
+      "itemFamilyKey": "ef_stinger",
+      "brandKey": "express_fishing",
+      "categoryId": 12,
+      "properties": {
+        "slot": "hook",
+        "manufacturer": "青屿渔具社",
+        "description": "轻型单钩，适合港内细线钓组。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayFineIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayFine",
+        "shopIcon": "fieldlab.qingyu.art.QuayFineIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayFine",
+        "fieldlab.qingyu.art.QuayFineIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.marine",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.marine",
+      "displayName": "乘风·船钩 2/0",
+      "templateSystemId": "mhook_20870",
+      "itemFamilyKey": "sim_hook_marineser_m16",
+      "brandKey": "simmons",
+      "categoryId": 12,
+      "properties": {
+        "slot": "hook",
+        "manufacturer": "青屿渔具社",
+        "description": "海钓单钩，用于海水底钓钓组。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayMarineIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayMarine",
+        "shopIcon": "fieldlab.qingyu.art.QuayMarineIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayMarine",
+        "fieldlab.qingyu.art.QuayMarineIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.leader",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.leader",
+      "displayName": "礁影·钢丝引线",
+      "templateSystemId": "s_leader_40001",
+      "itemFamilyKey": "",
+      "brandKey": "express_fishing",
+      "categoryId": 13,
+      "properties": {
+        "slot": "leader",
+        "manufacturer": "青屿渔具社",
+        "description": "抛投拟饵时可用的耐磨引线。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayLeaderIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayLeader",
+        "shopIcon": "fieldlab.qingyu.art.QuayLeaderIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayLeader",
+        "fieldlab.qingyu.art.QuayLeaderIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.trail",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.trail",
+      "displayName": "潮光·尼龙引线 11 lb",
+      "templateSystemId": "mn_leader_40326",
+      "itemFamilyKey": "syb_sline_leader_sp",
+      "brandKey": "syberia",
+      "categoryId": 13,
+      "properties": {
+        "slot": "leader",
+        "manufacturer": "青屿渔具社",
+        "description": "近岸用尼龙前导，按钓组允许的连接方式选装。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayTrailIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayTrail",
+        "shopIcon": "fieldlab.qingyu.art.QuayTrailIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayTrail",
+        "fieldlab.qingyu.art.QuayTrailIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.shock",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.shock",
+      "displayName": "远礁·缓潮减震引线 2 米",
+      "templateSystemId": "sh_leader_40815",
+      "itemFamilyKey": "sm_hipower_sh_lid",
+      "brandKey": "solid_mats",
+      "categoryId": 13,
+      "properties": {
+        "slot": "leader",
+        "manufacturer": "青屿渔具社",
+        "description": "80 磅减震引线，接在主线与海钓钓组之间。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayShockIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayShock",
+        "shopIcon": "fieldlab.qingyu.art.QuayShockIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayShock",
+        "fieldlab.qingyu.art.QuayShockIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.dropper",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.dropper",
+      "displayName": "远礁·分潮海洋引线 1 米",
+      "templateSystemId": "mar_leader_40831",
+      "itemFamilyKey": "sm_hipower_mar_lid_1m",
+      "brandKey": "solid_mats",
+      "categoryId": 13,
+      "properties": {
+        "slot": "leader",
+        "manufacturer": "青屿渔具社",
+        "description": "80 磅海洋引线，末端带转环。经典海钓沉底的两条支线分别安装一根。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayDropperIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayDropper",
+        "shopIcon": "fieldlab.qingyu.art.QuayDropperIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayDropper",
+        "fieldlab.qingyu.art.QuayDropperIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.swivel",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.swivel",
+      "displayName": "回湾·别针转环 18",
+      "templateSystemId": "swlock_40049",
+      "itemFamilyKey": "syb_swlocks",
+      "brandKey": "syberia",
+      "categoryId": 14,
+      "properties": {
+        "slot": "swivel",
+        "manufacturer": "青屿渔具社",
+        "description": "带别针的转环，便于更换组件。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuaySwivelIcon",
+        "previewModel": "fieldlab.qingyu.art.QuaySwivel",
+        "shopIcon": "fieldlab.qingyu.art.QuaySwivelIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuaySwivel",
+        "fieldlab.qingyu.art.QuaySwivelIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.wire",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.wire",
+      "displayName": "潮工·钢丝料",
+      "templateSystemId": "wrl_40001",
+      "itemFamilyKey": "",
+      "brandKey": "express_fishing",
+      "categoryId": 15,
+      "properties": {
+        "slot": "leaderMaterial",
+        "manufacturer": "青屿渔具社",
+        "description": "制作钢丝引线用的盘装材料。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayWireIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayWire",
+        "shopIcon": "fieldlab.qingyu.art.QuayWireIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayWire",
+        "fieldlab.qingyu.art.QuayWireIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.blink",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.blink",
+      "displayName": "银月·落日亮片",
+      "templateSystemId": "spinner_2713",
+      "itemFamilyKey": "hc_brilliance_colorado_1-4",
+      "brandKey": "heaven_creek",
+      "categoryId": 17,
+      "properties": {
+        "slot": "lure",
+        "manufacturer": "青屿渔具社",
+        "description": "亮片在收线时闪动，适合搜索码头外缘和沙滩的浅水带。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayBlinkIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayBlink",
+        "shopIcon": "fieldlab.qingyu.art.QuayBlinkIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayBlink",
+        "fieldlab.qingyu.art.QuayBlinkIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.jig",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.jig",
+      "displayName": "沉星·银背 70",
+      "templateSystemId": "pilkerlures_2502",
+      "itemFamilyKey": "jax_bond70",
+      "brandKey": "jax",
+      "categoryId": 17,
+      "properties": {
+        "slot": "lure",
+        "manufacturer": "青屿渔具社",
+        "description": "船用铁板，宜在深沟或礁坡上方垂直提放。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayJigIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayJig",
+        "shopIcon": "fieldlab.qingyu.art.QuayJigIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayJig",
+        "fieldlab.qingyu.art.QuayJigIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.shad",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.shad",
+      "displayName": "银鳞·玉筋鱼 4",
+      "templateSystemId": "softplastic_m_1624",
+      "itemFamilyKey": "ef_super_minnow_4",
+      "brandKey": "express_fishing",
+      "categoryId": 17,
+      "properties": {
+        "slot": "lure",
+        "manufacturer": "青屿渔具社",
+        "description": "小型软饵，可用于适配的软饵钓组。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayShadIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayShad",
+        "shopIcon": "fieldlab.qingyu.art.QuayShadIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayShad",
+        "fieldlab.qingyu.art.QuayShadIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.bob",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.bob",
+      "displayName": "涌浪·朱顶漂",
+      "templateSystemId": "bob_25003",
+      "itemFamilyKey": "ef_bob_original",
+      "brandKey": "express_fishing",
+      "categoryId": 28,
+      "properties": {
+        "slot": "float",
+        "manufacturer": "青屿渔具社",
+        "description": "固定浮漂，在近岸背风处观察漂尖的微小变化。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayBobIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayBob",
+        "shopIcon": "fieldlab.qingyu.art.QuayBobIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayBob",
+        "fieldlab.qingyu.art.QuayBobIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.pear",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.pear",
+      "displayName": "潮石·梨坠 5",
+      "templateSystemId": "psinker_30014",
+      "itemFamilyKey": "ef_pearsinkers",
+      "brandKey": "express_fishing",
+      "categoryId": 29,
+      "properties": {
+        "slot": "sinker",
+        "manufacturer": "青屿渔具社",
+        "description": "梨形底坠，用于沙底或缓流的沉底钓组。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayPearIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayPear",
+        "shopIcon": "fieldlab.qingyu.art.QuayPearIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayPear",
+        "fieldlab.qingyu.art.QuayPearIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.seasink",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.seasink",
+      "displayName": "乘风·豆坠 200",
+      "templateSystemId": "seasinker_30637",
+      "itemFamilyKey": "octackles_wgtbeanslv",
+      "brandKey": "oceanic_tackles",
+      "categoryId": 29,
+      "properties": {
+        "slot": "sinker",
+        "manufacturer": "青屿渔具社",
+        "description": "船钓重坠，用于较深海水中的垂直钓组。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuaySeasinkIcon",
+        "previewModel": "fieldlab.qingyu.art.QuaySeasink",
+        "shopIcon": "fieldlab.qingyu.art.QuaySeasinkIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuaySeasink",
+        "fieldlab.qingyu.art.QuaySeasinkIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.basket",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.basket",
+      "displayName": "照潮·网笼 5",
+      "templateSystemId": "mfeeder_30009",
+      "itemFamilyKey": "ef_meshfeeders",
+      "brandKey": "express_fishing",
+      "categoryId": 31,
+      "properties": {
+        "slot": "feederCage",
+        "manufacturer": "青屿渔具社",
+        "description": "网状饵笼，随沉底钓组将混合饵送往钓点。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayBasketIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayBasket",
+        "shopIcon": "fieldlab.qingyu.art.QuayBasketIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayBasket",
+        "fieldlab.qingyu.art.QuayBasketIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.bell",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.bell",
+      "displayName": "照潮·双铃",
+      "templateSystemId": "feeder_bell",
+      "itemFamilyKey": "",
+      "brandKey": "express_fishing",
+      "categoryId": 47,
+      "properties": {
+        "slot": "alarm",
+        "manufacturer": "青屿渔具社",
+        "description": "沉底钓咬钩提示铃。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayBellIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayBell",
+        "shopIcon": "fieldlab.qingyu.art.QuayBellIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayBell",
+        "fieldlab.qingyu.art.QuayBellIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.floatcast",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.floatcast",
+      "displayName": "燕羽·浮水助投 8 g",
+      "templateSystemId": "sbir_25154",
+      "itemFamilyKey": "sim_sbirolino_f",
+      "brandKey": "simmons",
+      "categoryId": 44,
+      "properties": {
+        "slot": "sbiro",
+        "manufacturer": "青屿渔具社",
+        "description": "浮水型助投器，搭配相应的助投钓组。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayFloatcastIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayFloatcast",
+        "shopIcon": "fieldlab.qingyu.art.QuayFloatcastIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayFloatcast",
+        "fieldlab.qingyu.art.QuayFloatcastIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.mix",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.mix",
+      "displayName": "海街·麦香基料",
+      "templateSystemId": "mix_groundcrackers",
+      "itemFamilyKey": "hvz_feed_mix",
+      "brandKey": "van_zandt",
+      "categoryId": 18,
+      "properties": {
+        "slot": "mix",
+        "manufacturer": "青屿渔具社",
+        "description": "用面包屑研磨而成的混合饵基料。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayMixIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayMix",
+        "shopIcon": "fieldlab.qingyu.art.QuayMixIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayMix",
+        "fieldlab.qingyu.art.QuayMixIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.net",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.net",
+      "displayName": "港湾·三米抄网",
+      "templateSystemId": "ef_land_net_3m",
+      "itemFamilyKey": "",
+      "brandKey": "express_fishing",
+      "categoryId": 35,
+      "properties": {
+        "slot": "accessory",
+        "manufacturer": "青屿渔具社",
+        "description": "岸边抄鱼用的长柄抄网。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayNetIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayNet",
+        "shopIcon": "fieldlab.qingyu.art.QuayNetIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayNet",
+        "fieldlab.qingyu.art.QuayNetIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.worm",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.worm",
+      "displayName": "潮间·活蚯蚓",
+      "templateSystemId": "worm_01",
+      "itemFamilyKey": "",
+      "brandKey": "nature",
+      "categoryId": 27,
+      "properties": {
+        "slot": "bait",
+        "manufacturer": "青屿渔具社",
+        "description": "近岸浮钓或底钓的常用虫饵。 每包 12 份。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayWormIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayWorm",
+        "shopIcon": "fieldlab.qingyu.art.QuayWormIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "12"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 12
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayWorm",
+        "fieldlab.qingyu.art.QuayWormIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.clam",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.clam",
+      "displayName": "潮间·鲜贻贝",
+      "templateSystemId": "fb_mussel",
+      "itemFamilyKey": "",
+      "brandKey": "",
+      "categoryId": 27,
+      "properties": {
+        "slot": "bait",
+        "manufacturer": "青屿渔具社",
+        "description": "取自礁石边的贝肉，适合底层鱼。 每包 12 份。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayClamIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayClam",
+        "shopIcon": "fieldlab.qingyu.art.QuayClamIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "12"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 12
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayClam",
+        "fieldlab.qingyu.art.QuayClamIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.rag",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.rag",
+      "displayName": "潮间·青沙蚕",
+      "templateSystemId": "fb_nereis",
+      "itemFamilyKey": "",
+      "brandKey": "",
+      "categoryId": 27,
+      "properties": {
+        "slot": "bait",
+        "manufacturer": "青屿渔具社",
+        "description": "在港内和浅礁探底用的海虫。 每包 12 份。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayRagIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayRag",
+        "shopIcon": "fieldlab.qingyu.art.QuayRagIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "12"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 12
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayRag",
+        "fieldlab.qingyu.art.QuayRagIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.lug",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.lug",
+      "displayName": "潮间·沙蠋",
+      "templateSystemId": "fb_lugworm",
+      "itemFamilyKey": "",
+      "brandKey": "",
+      "categoryId": 27,
+      "properties": {
+        "slot": "bait",
+        "manufacturer": "青屿渔具社",
+        "description": "取自沙滩潮沟的虫饵。 每包 12 份。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayLugIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayLug",
+        "shopIcon": "fieldlab.qingyu.art.QuayLugIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "12"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 12
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayLug",
+        "fieldlab.qingyu.art.QuayLugIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.krill",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.krill",
+      "displayName": "潮间·小海虾",
+      "templateSystemId": "fb_shrimp",
+      "itemFamilyKey": "",
+      "brandKey": "",
+      "categoryId": 27,
+      "properties": {
+        "slot": "bait",
+        "manufacturer": "青屿渔具社",
+        "description": "适合沿礁区缓缓下放。 每包 12 份。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayKrillIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayKrill",
+        "shopIcon": "fieldlab.qingyu.art.QuayKrillIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "12"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 12
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayKrill",
+        "fieldlab.qingyu.art.QuayKrillIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.squid",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.squid",
+      "displayName": "潮间·鱿鱼条",
+      "templateSystemId": "fb_squid",
+      "itemFamilyKey": "",
+      "brandKey": "",
+      "categoryId": 27,
+      "properties": {
+        "slot": "bait",
+        "manufacturer": "青屿渔具社",
+        "description": "切成细长条，适合船钓钩组。 每包 12 份。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuaySquidIcon",
+        "previewModel": "fieldlab.qingyu.art.QuaySquid",
+        "shopIcon": "fieldlab.qingyu.art.QuaySquidIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "12"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 12
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuaySquid",
+        "fieldlab.qingyu.art.QuaySquidIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.mackerel",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.mackerel",
+      "displayName": "潮间·鲐鱼片",
+      "templateSystemId": "fb_lf_makrel",
+      "itemFamilyKey": "",
+      "brandKey": "",
+      "categoryId": 27,
+      "properties": {
+        "slot": "bait",
+        "manufacturer": "青屿渔具社",
+        "description": "小块鲐鱼肉，适合港外海底钓组。 每包 12 份。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayMackerelIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayMackerel",
+        "shopIcon": "fieldlab.qingyu.art.QuayMackerelIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "12"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 12
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayMackerel",
+        "fieldlab.qingyu.art.QuayMackerelIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.herring",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.herring",
+      "displayName": "潮间·鲱鱼片",
+      "templateSystemId": "fb_lf_seld",
+      "itemFamilyKey": "",
+      "brandKey": "",
+      "categoryId": 27,
+      "properties": {
+        "slot": "bait",
+        "manufacturer": "青屿渔具社",
+        "description": "油脂丰富的小块鱼肉，可用于海钓。 每包 12 份。",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayHerringIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayHerring",
+        "shopIcon": "fieldlab.qingyu.art.QuayHerringIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "12"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 12
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayHerring",
+        "fieldlab.qingyu.art.QuayHerringIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.bun",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.bun",
+      "displayName": "海草房·鲜虾大包",
+      "templateSystemId": "r_pie",
+      "itemFamilyKey": "",
+      "brandKey": "ny_bazaar",
+      "categoryId": 26,
+      "properties": {
+        "slot": "food",
+        "manufacturer": "海街小灶",
+        "description": "海虾与韭菜包进发面，下笼蒸熟。适合出船前垫肚子。 每份可食用 2 次。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayBunIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayBun",
+        "shopIcon": "fieldlab.qingyu.art.QuayBunIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "2",
+        "fmjcdnijhom": "2"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 2,
+        "fmjcdnijhom": 2,
+        "ofcmUse": "consumable.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayBun",
+        "fieldlab.qingyu.art.QuayBunIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.dumpling",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.dumpling",
+      "displayName": "船家·鲅鱼水饺",
+      "templateSystemId": "pelmeni",
+      "itemFamilyKey": "",
+      "brandKey": "",
+      "categoryId": 26,
+      "properties": {
+        "slot": "food",
+        "manufacturer": "海街小灶",
+        "description": "鲅鱼馅拌韭菜，趁热蘸醋。饥饿时食用。 每份可食用 2 次。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayDumplingIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayDumpling",
+        "shopIcon": "fieldlab.qingyu.art.QuayDumplingIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "2",
+        "fmjcdnijhom": "2"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 2,
+        "fmjcdnijhom": 2,
+        "ofcmUse": "consumable.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayDumpling",
+        "fieldlab.qingyu.art.QuayDumplingIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.soup",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.soup",
+      "displayName": "小灶·海鲜疙瘩汤",
+      "templateSystemId": "fish_soup_nal",
+      "itemFamilyKey": "",
+      "brandKey": "",
+      "categoryId": 26,
+      "properties": {
+        "slot": "food",
+        "manufacturer": "海街小灶",
+        "description": "用鲜鱼和蛤蜊煮汤，撒入面疙瘩。一碗热汤用来充饥。 每份可食用 1 次。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuaySoupIcon",
+        "previewModel": "fieldlab.qingyu.art.QuaySoup",
+        "shopIcon": "fieldlab.qingyu.art.QuaySoupIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "1",
+        "fmjcdnijhom": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 1,
+        "fmjcdnijhom": 1,
+        "ofcmUse": "consumable.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuaySoup",
+        "fieldlab.qingyu.art.QuaySoupIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.apple",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.apple",
+      "displayName": "果园·胶东红富士",
+      "templateSystemId": "apples",
+      "itemFamilyKey": "",
+      "brandKey": "",
+      "categoryId": 26,
+      "properties": {
+        "slot": "food",
+        "manufacturer": "海街小灶",
+        "description": "洗净的苹果，随身带上栈桥。 每份可食用 3 次。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayAppleIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayApple",
+        "shopIcon": "fieldlab.qingyu.art.QuayAppleIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "3",
+        "fmjcdnijhom": "3"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 3,
+        "fmjcdnijhom": 3,
+        "ofcmUse": "consumable.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayApple",
+        "fieldlab.qingyu.art.QuayAppleIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.egg",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.egg",
+      "displayName": "海街·茶叶蛋",
+      "templateSystemId": "boiled_egg",
+      "itemFamilyKey": "",
+      "brandKey": "",
+      "categoryId": 26,
+      "properties": {
+        "slot": "food",
+        "manufacturer": "海街小灶",
+        "description": "小火煨透的带壳鸡蛋。 每份可食用 2 次。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayEggIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayEgg",
+        "shopIcon": "fieldlab.qingyu.art.QuayEggIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "2",
+        "fmjcdnijhom": "2"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 2,
+        "fmjcdnijhom": 2,
+        "ofcmUse": "consumable.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayEgg",
+        "fieldlab.qingyu.art.QuayEggIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.cake",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.cake",
+      "displayName": "海街·玉米饼",
+      "templateSystemId": "pancakes",
+      "itemFamilyKey": "",
+      "brandKey": "",
+      "categoryId": 26,
+      "properties": {
+        "slot": "food",
+        "manufacturer": "海街小灶",
+        "description": "铛上小火煎至金黄，留着午后充饥。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayCakeIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayCake",
+        "shopIcon": "fieldlab.qingyu.art.QuayCakeIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "1",
+        "fmjcdnijhom": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 1,
+        "fmjcdnijhom": 1,
+        "ofcmUse": "consumable.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayCake",
+        "fieldlab.qingyu.art.QuayCakeIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.tea",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.tea",
+      "displayName": "乳山·焙香绿茶",
+      "templateSystemId": "ab_tea_can",
+      "itemFamilyKey": "",
+      "brandKey": "",
+      "categoryId": 26,
+      "properties": {
+        "slot": "drink",
+        "manufacturer": "海街小灶",
+        "description": "码头现沏的热茶，适合风里钓久了暖一暖。 每份可饮用 3 次。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayTeaIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayTea",
+        "shopIcon": "fieldlab.qingyu.art.QuayTeaIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "3",
+        "fmjcdnijhom": "3"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 3,
+        "fmjcdnijhom": 3,
+        "ofcmUse": "consumable.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayTea",
+        "fieldlab.qingyu.art.QuayTeaIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.coffee",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.coffee",
+      "displayName": "海街·港口咖啡",
+      "templateSystemId": "big_coffee",
+      "itemFamilyKey": "",
+      "brandKey": "cafe_ukleyka",
+      "categoryId": 26,
+      "properties": {
+        "slot": "drink",
+        "manufacturer": "海街小灶",
+        "description": "天未亮时从小灶窗口带走的一杯热咖啡。 每份可饮用 2 次。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayCoffeeIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayCoffee",
+        "shopIcon": "fieldlab.qingyu.art.QuayCoffeeIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "2",
+        "fmjcdnijhom": "2"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 2,
+        "fmjcdnijhom": 2,
+        "ofcmUse": "consumable.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayCoffee",
+        "fieldlab.qingyu.art.QuayCoffeeIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.cocoa",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.cocoa",
+      "displayName": "海街·热可可",
+      "templateSystemId": "food_cacao",
+      "itemFamilyKey": "",
+      "brandKey": "food_factory",
+      "categoryId": 26,
+      "properties": {
+        "slot": "drink",
+        "manufacturer": "海街小灶",
+        "description": "棕色搪瓷杯里装的热可可，留给夜航归来的人。 每份可饮用 2 次。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayCocoaIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayCocoa",
+        "shopIcon": "fieldlab.qingyu.art.QuayCocoaIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "ljnnpokapig": "2",
+        "fmjcdnijhom": "2"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ljnnpokapig": 2,
+        "fmjcdnijhom": 2,
+        "ofcmUse": "consumable.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayCocoa",
+        "fieldlab.qingyu.art.QuayCocoaIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.pliers",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.pliers",
+      "displayName": "潮工·钓鱼钳",
+      "templateSystemId": "fishing_pliers",
+      "itemFamilyKey": "",
+      "brandKey": "fiskarna",
+      "categoryId": 41,
+      "properties": {
+        "slot": "tools",
+        "manufacturer": "潮生绳网行",
+        "description": "钓具配件整理用的长嘴钳。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayPliersIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayPliers",
+        "shopIcon": "fieldlab.qingyu.art.QuayPliersIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ofcmUse": "craft.part.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayPliers",
+        "fieldlab.qingyu.art.QuayPliersIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.pot",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.pot",
+      "displayName": "小灶·炖汤锅",
+      "templateSystemId": "port_bowler",
+      "itemFamilyKey": "",
+      "brandKey": "fiskarna",
+      "categoryId": 41,
+      "properties": {
+        "slot": "tools",
+        "manufacturer": "潮生绳网行",
+        "description": "港边常用的带提梁汤锅。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayPotIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayPot",
+        "shopIcon": "fieldlab.qingyu.art.QuayPotIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ofcmUse": "craft.part.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayPot",
+        "fieldlab.qingyu.art.QuayPotIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.kettle",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.kettle",
+      "displayName": "小灶·搪瓷水壶",
+      "templateSystemId": "kettle",
+      "itemFamilyKey": "",
+      "brandKey": "fiskarna",
+      "categoryId": 41,
+      "properties": {
+        "slot": "tools",
+        "manufacturer": "潮生绳网行",
+        "description": "出钓可带上的烧水壶。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayKettleIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayKettle",
+        "shopIcon": "fieldlab.qingyu.art.QuayKettleIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ofcmUse": "craft.part.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayKettle",
+        "fieldlab.qingyu.art.QuayKettleIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.pan",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.pan",
+      "displayName": "小灶·平底锅",
+      "templateSystemId": "pan",
+      "itemFamilyKey": "",
+      "brandKey": "fiskarna",
+      "categoryId": 41,
+      "properties": {
+        "slot": "tools",
+        "manufacturer": "潮生绳网行",
+        "description": "海边人家煎鱼用的长柄平底锅。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayPanIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayPan",
+        "shopIcon": "fieldlab.qingyu.art.QuayPanIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ofcmUse": "craft.part.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayPan",
+        "fieldlab.qingyu.art.QuayPanIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.sandpaper",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.sandpaper",
+      "displayName": "潮工·水砂纸",
+      "templateSystemId": "material_najdak",
+      "itemFamilyKey": "",
+      "brandKey": "fiskarna",
+      "categoryId": 42,
+      "properties": {
+        "slot": "supply",
+        "manufacturer": "潮生绳网行",
+        "description": "打磨手工拟饵坯料的细砂纸。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuaySandpaperIcon",
+        "previewModel": "fieldlab.qingyu.art.QuaySandpaper",
+        "shopIcon": "fieldlab.qingyu.art.QuaySandpaperIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ofcmUse": "craft.part.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuaySandpaper",
+        "fieldlab.qingyu.art.QuaySandpaperIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.paint",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.paint",
+      "displayName": "潮工·拟饵色漆",
+      "templateSystemId": "material_colorsbox",
+      "itemFamilyKey": "",
+      "brandKey": "fiskarna",
+      "categoryId": 42,
+      "properties": {
+        "slot": "supply",
+        "manufacturer": "潮生绳网行",
+        "description": "给自制木饵上色。配合轻木条、钢丝和水砂纸，可制作摇滚型拟饵。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayPaintIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayPaint",
+        "shopIcon": "fieldlab.qingyu.art.QuayPaintIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ofcmUse": "craft.part.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayPaint",
+        "fieldlab.qingyu.art.QuayPaintIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.metal",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.metal",
+      "displayName": "潮工·黄铜片",
+      "templateSystemId": "material_brass_plate",
+      "itemFamilyKey": "",
+      "brandKey": "fiskarna",
+      "categoryId": 42,
+      "properties": {
+        "slot": "supply",
+        "manufacturer": "潮生绳网行",
+        "description": "制作金属亮片用的黄铜料。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayMetalIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayMetal",
+        "shopIcon": "fieldlab.qingyu.art.QuayMetalIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ofcmUse": "craft.part.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayMetal",
+        "fieldlab.qingyu.art.QuayMetalIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.steel",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.steel",
+      "displayName": "潮工·不锈钢丝",
+      "templateSystemId": "material_steel_wire",
+      "itemFamilyKey": "",
+      "brandKey": "fiskarna",
+      "categoryId": 42,
+      "properties": {
+        "slot": "supply",
+        "manufacturer": "潮生绳网行",
+        "description": "手工制作拟饵的配料。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuaySteelIcon",
+        "previewModel": "fieldlab.qingyu.art.QuaySteel",
+        "shopIcon": "fieldlab.qingyu.art.QuaySteelIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ofcmUse": "craft.part.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuaySteel",
+        "fieldlab.qingyu.art.QuaySteelIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.timber",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.timber",
+      "displayName": "潮工·轻木坯",
+      "templateSystemId": "material_balsa_bar",
+      "itemFamilyKey": "",
+      "brandKey": "lumberjacks",
+      "categoryId": 42,
+      "properties": {
+        "slot": "supply",
+        "manufacturer": "潮生绳网行",
+        "description": "便于打磨成形的木料。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayTimberIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayTimber",
+        "shopIcon": "fieldlab.qingyu.art.QuayTimberIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ofcmUse": "craft.part.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayTimber",
+        "fieldlab.qingyu.art.QuayTimberIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.wood",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.wood",
+      "displayName": "岸灶·柴捆",
+      "templateSystemId": "woodstack",
+      "itemFamilyKey": "",
+      "brandKey": "fiskarna",
+      "categoryId": 42,
+      "properties": {
+        "slot": "supply",
+        "manufacturer": "潮生绳网行",
+        "description": "晒干后用麻绳扎成小捆的木柴。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayWoodIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayWood",
+        "shopIcon": "fieldlab.qingyu.art.QuayWoodIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ofcmUse": "craft.part.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayWood",
+        "fieldlab.qingyu.art.QuayWoodIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.matches",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.matches",
+      "displayName": "岸灶·火柴",
+      "templateSystemId": "matches",
+      "itemFamilyKey": "",
+      "brandKey": "",
+      "categoryId": 42,
+      "properties": {
+        "slot": "supply",
+        "manufacturer": "潮生绳网行",
+        "description": "木杆火柴，装在防潮纸盒里。",
+        "exportItem": "true",
+        "placementTags": "origin:qingyu",
+        "inventoryIcon": "fieldlab.qingyu.art.QuayMatchesIcon",
+        "previewModel": "fieldlab.qingyu.art.QuayMatches",
+        "shopIcon": "fieldlab.qingyu.art.QuayMatchesIcon"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "ofcmUse": "craft.part.v1"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.QuayMatches",
+        "fieldlab.qingyu.art.QuayMatchesIcon"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.shop",
+      "kind": "shop",
+      "displayName": "青屿渔具社",
+      "properties": {
+        "manufacturer": "青屿渔具社",
+        "nativeStoreId": "fieldlab.qingyu.shop",
+        "waterMapId": "fieldlab.qingyu.island"
+      },
+      "data": {
+        "items": [
+          {
+            "id": "fieldlab.qingyu.spin",
+            "itemId": "fieldlab.qingyu.spin",
+            "key": "spin",
+            "displayName": "青屿 · 礁影 S60L",
+            "silver": 1,
+            "currency": "silver",
+            "description": "1 级 · 1.8 米轻型纺车竿。配海风 2000、主线和 6 克亮片。"
+          },
+          {
+            "id": "fieldlab.qingyu.reel",
+            "itemId": "fieldlab.qingyu.reel",
+            "key": "reel",
+            "displayName": "青屿 · 海风 2000",
+            "silver": 1,
+            "currency": "silver",
+            "description": "1 级 · 纺车轮，出厂已装蓝湾 2000 线杯。"
+          },
+          {
+            "id": "fieldlab.qingyu.float",
+            "itemId": "fieldlab.qingyu.float",
+            "key": "float",
+            "displayName": "青屿 · 流萤 0.95",
+            "silver": 1,
+            "currency": "silver",
+            "description": "1 级 · 固定浮漂钓组，配手竿、主线、鱼钩和鱼饵。"
+          },
+          {
+            "id": "fieldlab.qingyu.spinner",
+            "itemId": "fieldlab.qingyu.spinner",
+            "key": "spinner",
+            "displayName": "青屿 · 银梭 6 g",
+            "silver": 1,
+            "currency": "silver",
+            "description": "1 级 · 旋转亮片，配 2–10 克纺车竿，缓慢匀速回收。"
+          },
+          {
+            "id": "fieldlab.qingyu.pole",
+            "itemId": "fieldlab.qingyu.pole",
+            "key": "pole",
+            "displayName": "浅滩·潮生 4.8",
+            "silver": 35,
+            "currency": "silver",
+            "description": "4.8 米手竿，适合在港内静水用固定浮漂找底。"
+          },
+          {
+            "id": "fieldlab.qingyu.spn2",
+            "itemId": "fieldlab.qingyu.spn2",
+            "key": "spn2",
+            "displayName": "礁影·防波堤 S60MH",
+            "silver": 68,
+            "currency": "silver",
+            "description": "中重型纺车竿，用于堤头抛投较重的拟饵。"
+          },
+          {
+            "id": "fieldlab.qingyu.cast",
+            "itemId": "fieldlab.qingyu.cast",
+            "key": "cast",
+            "displayName": "凌波·礁下 C60MH",
+            "silver": 95,
+            "currency": "silver",
+            "description": "枪柄路亚竿，搭配低轮廓水滴轮，在岸礁边缘搜索。"
+          },
+          {
+            "id": "fieldlab.qingyu.feed",
+            "itemId": "fieldlab.qingyu.feed",
+            "key": "feed",
+            "displayName": "照潮·港湾 FD100",
+            "silver": 76,
+            "currency": "silver",
+            "description": "飞德沉底竿，适合缓流中使用饵笼或配重。"
+          },
+          {
+            "id": "fieldlab.qingyu.sea",
+            "itemId": "fieldlab.qingyu.sea",
+            "key": "sea",
+            "displayName": "远礁·贯潮 88",
+            "silver": 245,
+            "currency": "silver",
+            "description": "海钓铁板竿。搭配鼓式海轮，适合从船舷向深水垂直下放拟饵。"
+          },
+          {
+            "id": "fieldlab.qingyu.boat",
+            "itemId": "fieldlab.qingyu.boat",
+            "key": "boat",
+            "displayName": "远礁·听涛 70",
+            "silver": 299,
+            "currency": "silver",
+            "description": "近海船钓竿，搭配传统海轮、海钩和切段鱼饵。"
+          },
+          {
+            "id": "fieldlab.qingyu.reel3",
+            "itemId": "fieldlab.qingyu.reel3",
+            "key": "reel3",
+            "displayName": "退潮·岬角 3000",
+            "silver": 89,
+            "currency": "silver",
+            "description": "纺车轮，已装岬角 3000 线杯。适合防波堤路亚和飞德竿。"
+          },
+          {
+            "id": "fieldlab.qingyu.low",
+            "itemId": "fieldlab.qingyu.low",
+            "key": "low",
+            "displayName": "凌波·黄海 LP",
+            "silver": 119,
+            "currency": "silver",
+            "description": "低轮廓水滴轮，配枪柄竿和黄海线杯。"
+          },
+          {
+            "id": "fieldlab.qingyu.troll",
+            "itemId": "fieldlab.qingyu.troll",
+            "key": "troll",
+            "displayName": "远礁·乘风 10",
+            "silver": 159,
+            "currency": "silver",
+            "description": "传统鼓式海轮，已装乘风 10 线杯，适合近岸船钓。"
+          },
+          {
+            "id": "fieldlab.qingyu.heavy",
+            "itemId": "fieldlab.qingyu.heavy",
+            "key": "heavy",
+            "displayName": "远礁·乘风 20",
+            "silver": 210,
+            "currency": "silver",
+            "description": "传统鼓式海轮，已装乘风 20 线杯，用于较深水层。"
+          },
+          {
+            "id": "fieldlab.qingyu.mono",
+            "itemId": "fieldlab.qingyu.mono",
+            "key": "mono",
+            "displayName": "潮光·尼龙 7 lb",
+            "silver": 6,
+            "currency": "silver",
+            "description": "岸钓尼龙主线，适合手竿和轻型纺车轮。"
+          },
+          {
+            "id": "fieldlab.qingyu.mono2",
+            "itemId": "fieldlab.qingyu.mono2",
+            "key": "mono2",
+            "displayName": "潮光·尼龙 5 lb",
+            "silver": 5,
+            "currency": "silver",
+            "description": "柔软细线，适合静水小钩细漂。"
+          },
+          {
+            "id": "fieldlab.qingyu.braid",
+            "itemId": "fieldlab.qingyu.braid",
+            "key": "braid",
+            "displayName": "远礁·青绿编织 20 lb",
+            "silver": 13,
+            "currency": "silver",
+            "description": "用于礁区搜索的编织主线，适合搭配前导线。"
+          },
+          {
+            "id": "fieldlab.qingyu.cord",
+            "itemId": "fieldlab.qingyu.cord",
+            "key": "cord",
+            "displayName": "乘风·深水编织 120 lb",
+            "silver": 29,
+            "currency": "silver",
+            "description": "船钓编织线，装线前留意线杯容量和整套钓组的承载能力。"
+          },
+          {
+            "id": "fieldlab.qingyu.fluoro",
+            "itemId": "fieldlab.qingyu.fluoro",
+            "key": "fluoro",
+            "displayName": "透湾·氟碳 4 lb",
+            "silver": 8,
+            "currency": "silver",
+            "description": "100 米氟碳线，用于清水细线作钓。"
+          },
+          {
+            "id": "fieldlab.qingyu.hook",
+            "itemId": "fieldlab.qingyu.hook",
+            "key": "hook",
+            "displayName": "浅滩·袖形钩 12",
+            "silver": 3,
+            "currency": "silver",
+            "description": "小号单钩，适合沙蚕段、蚯蚓与小虾。"
+          },
+          {
+            "id": "fieldlab.qingyu.fine",
+            "itemId": "fieldlab.qingyu.fine",
+            "key": "fine",
+            "displayName": "浅滩·细钩 16",
+            "silver": 3,
+            "currency": "silver",
+            "description": "轻型单钩，适合港内细线钓组。"
+          },
+          {
+            "id": "fieldlab.qingyu.marine",
+            "itemId": "fieldlab.qingyu.marine",
+            "key": "marine",
+            "displayName": "乘风·船钩 2/0",
+            "silver": 7,
+            "currency": "silver",
+            "description": "海钓单钩，用于海水底钓钓组。"
+          },
+          {
+            "id": "fieldlab.qingyu.leader",
+            "itemId": "fieldlab.qingyu.leader",
+            "key": "leader",
+            "displayName": "礁影·钢丝引线",
+            "silver": 6,
+            "currency": "silver",
+            "description": "抛投拟饵时可用的耐磨引线。"
+          },
+          {
+            "id": "fieldlab.qingyu.trail",
+            "itemId": "fieldlab.qingyu.trail",
+            "key": "trail",
+            "displayName": "潮光·尼龙引线 11 lb",
+            "silver": 6,
+            "currency": "silver",
+            "description": "近岸用尼龙前导，按钓组允许的连接方式选装。"
+          },
+          {
+            "id": "fieldlab.qingyu.shock",
+            "itemId": "fieldlab.qingyu.shock",
+            "key": "shock",
+            "displayName": "远礁·缓潮减震引线 2 米",
+            "silver": 18,
+            "currency": "silver",
+            "description": "80 磅减震引线，接在主线与海钓钓组之间。"
+          },
+          {
+            "id": "fieldlab.qingyu.dropper",
+            "itemId": "fieldlab.qingyu.dropper",
+            "key": "dropper",
+            "displayName": "远礁·分潮海洋引线 1 米",
+            "silver": 12,
+            "currency": "silver",
+            "description": "80 磅海洋引线，末端带转环。经典海钓沉底的两条支线分别安装一根。"
+          },
+          {
+            "id": "fieldlab.qingyu.swivel",
+            "itemId": "fieldlab.qingyu.swivel",
+            "key": "swivel",
+            "displayName": "回湾·别针转环 18",
+            "silver": 4,
+            "currency": "silver",
+            "description": "带别针的转环，便于更换组件。"
+          },
+          {
+            "id": "fieldlab.qingyu.wire",
+            "itemId": "fieldlab.qingyu.wire",
+            "key": "wire",
+            "displayName": "潮工·钢丝料",
+            "silver": 8,
+            "currency": "silver",
+            "description": "制作钢丝引线用的盘装材料。"
+          },
+          {
+            "id": "fieldlab.qingyu.blink",
+            "itemId": "fieldlab.qingyu.blink",
+            "key": "blink",
+            "displayName": "银月·落日亮片",
+            "silver": 7,
+            "currency": "silver",
+            "description": "亮片在收线时闪动，适合搜索码头外缘和沙滩的浅水带。"
+          },
+          {
+            "id": "fieldlab.qingyu.jig",
+            "itemId": "fieldlab.qingyu.jig",
+            "key": "jig",
+            "displayName": "沉星·银背 70",
+            "silver": 25,
+            "currency": "silver",
+            "description": "船用铁板，宜在深沟或礁坡上方垂直提放。"
+          },
+          {
+            "id": "fieldlab.qingyu.shad",
+            "itemId": "fieldlab.qingyu.shad",
+            "key": "shad",
+            "displayName": "银鳞·玉筋鱼 4",
+            "silver": 4,
+            "currency": "silver",
+            "description": "小型软饵，可用于适配的软饵钓组。"
+          },
+          {
+            "id": "fieldlab.qingyu.bob",
+            "itemId": "fieldlab.qingyu.bob",
+            "key": "bob",
+            "displayName": "涌浪·朱顶漂",
+            "silver": 3,
+            "currency": "silver",
+            "description": "固定浮漂，在近岸背风处观察漂尖的微小变化。"
+          },
+          {
+            "id": "fieldlab.qingyu.pear",
+            "itemId": "fieldlab.qingyu.pear",
+            "key": "pear",
+            "displayName": "潮石·梨坠 5",
+            "silver": 3,
+            "currency": "silver",
+            "description": "梨形底坠，用于沙底或缓流的沉底钓组。"
+          },
+          {
+            "id": "fieldlab.qingyu.seasink",
+            "itemId": "fieldlab.qingyu.seasink",
+            "key": "seasink",
+            "displayName": "乘风·豆坠 200",
+            "silver": 11,
+            "currency": "silver",
+            "description": "船钓重坠，用于较深海水中的垂直钓组。"
+          },
+          {
+            "id": "fieldlab.qingyu.basket",
+            "itemId": "fieldlab.qingyu.basket",
+            "key": "basket",
+            "displayName": "照潮·网笼 5",
+            "silver": 8,
+            "currency": "silver",
+            "description": "网状饵笼，随沉底钓组将混合饵送往钓点。"
+          },
+          {
+            "id": "fieldlab.qingyu.bell",
+            "itemId": "fieldlab.qingyu.bell",
+            "key": "bell",
+            "displayName": "照潮·双铃",
+            "silver": 6,
+            "currency": "silver",
+            "description": "沉底钓咬钩提示铃。"
+          },
+          {
+            "id": "fieldlab.qingyu.floatcast",
+            "itemId": "fieldlab.qingyu.floatcast",
+            "key": "floatcast",
+            "displayName": "燕羽·浮水助投 8 g",
+            "silver": 11,
+            "currency": "silver",
+            "description": "浮水型助投器，搭配相应的助投钓组。"
+          },
+          {
+            "id": "fieldlab.qingyu.mix",
+            "itemId": "fieldlab.qingyu.mix",
+            "key": "mix",
+            "displayName": "海街·麦香基料",
+            "silver": 4,
+            "currency": "silver",
+            "description": "用面包屑研磨而成的混合饵基料。"
+          },
+          {
+            "id": "fieldlab.qingyu.net",
+            "itemId": "fieldlab.qingyu.net",
+            "key": "net",
+            "displayName": "港湾·三米抄网",
+            "silver": 59,
+            "currency": "silver",
+            "description": "岸边抄鱼用的长柄抄网。"
+          },
+          {
+            "id": "fieldlab.qingyu.worm",
+            "itemId": "fieldlab.qingyu.worm",
+            "key": "worm",
+            "displayName": "潮间·活蚯蚓",
+            "silver": 3,
+            "currency": "silver",
+            "description": "近岸浮钓或底钓的常用虫饵。 每包 12 份。"
+          },
+          {
+            "id": "fieldlab.qingyu.clam",
+            "itemId": "fieldlab.qingyu.clam",
+            "key": "clam",
+            "displayName": "潮间·鲜贻贝",
+            "silver": 5,
+            "currency": "silver",
+            "description": "取自礁石边的贝肉，适合底层鱼。 每包 12 份。"
+          },
+          {
+            "id": "fieldlab.qingyu.rag",
+            "itemId": "fieldlab.qingyu.rag",
+            "key": "rag",
+            "displayName": "潮间·青沙蚕",
+            "silver": 5,
+            "currency": "silver",
+            "description": "在港内和浅礁探底用的海虫。 每包 12 份。"
+          },
+          {
+            "id": "fieldlab.qingyu.lug",
+            "itemId": "fieldlab.qingyu.lug",
+            "key": "lug",
+            "displayName": "潮间·沙蠋",
+            "silver": 5,
+            "currency": "silver",
+            "description": "取自沙滩潮沟的虫饵。 每包 12 份。"
+          },
+          {
+            "id": "fieldlab.qingyu.krill",
+            "itemId": "fieldlab.qingyu.krill",
+            "key": "krill",
+            "displayName": "潮间·小海虾",
+            "silver": 6,
+            "currency": "silver",
+            "description": "适合沿礁区缓缓下放。 每包 12 份。"
+          },
+          {
+            "id": "fieldlab.qingyu.squid",
+            "itemId": "fieldlab.qingyu.squid",
+            "key": "squid",
+            "displayName": "潮间·鱿鱼条",
+            "silver": 8,
+            "currency": "silver",
+            "description": "切成细长条，适合船钓钩组。 每包 12 份。"
+          },
+          {
+            "id": "fieldlab.qingyu.mackerel",
+            "itemId": "fieldlab.qingyu.mackerel",
+            "key": "mackerel",
+            "displayName": "潮间·鲐鱼片",
+            "silver": 6,
+            "currency": "silver",
+            "description": "小块鲐鱼肉，适合港外海底钓组。 每包 12 份。"
+          },
+          {
+            "id": "fieldlab.qingyu.herring",
+            "itemId": "fieldlab.qingyu.herring",
+            "key": "herring",
+            "displayName": "潮间·鲱鱼片",
+            "silver": 6,
+            "currency": "silver",
+            "description": "油脂丰富的小块鱼肉，可用于海钓。 每包 12 份。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.kitchen",
+      "kind": "shop",
+      "displayName": "海街小灶",
+      "properties": {
+        "manufacturer": "海街小灶",
+        "nativeStoreId": "fieldlab.qingyu.kitchen",
+        "waterMapId": "fieldlab.qingyu.island"
+      },
+      "data": {
+        "items": [
+          {
+            "id": "fieldlab.qingyu.bun",
+            "itemId": "fieldlab.qingyu.bun",
+            "key": "bun",
+            "displayName": "海草房·鲜虾大包",
+            "silver": 9,
+            "currency": "silver",
+            "description": "海虾与韭菜包进发面，下笼蒸熟。适合出船前垫肚子。 每份可食用 2 次。"
+          },
+          {
+            "id": "fieldlab.qingyu.dumpling",
+            "itemId": "fieldlab.qingyu.dumpling",
+            "key": "dumpling",
+            "displayName": "船家·鲅鱼水饺",
+            "silver": 19,
+            "currency": "silver",
+            "description": "鲅鱼馅拌韭菜，趁热蘸醋。饥饿时食用。 每份可食用 2 次。"
+          },
+          {
+            "id": "fieldlab.qingyu.soup",
+            "itemId": "fieldlab.qingyu.soup",
+            "key": "soup",
+            "displayName": "小灶·海鲜疙瘩汤",
+            "silver": 21,
+            "currency": "silver",
+            "description": "用鲜鱼和蛤蜊煮汤，撒入面疙瘩。一碗热汤用来充饥。 每份可食用 1 次。"
+          },
+          {
+            "id": "fieldlab.qingyu.apple",
+            "itemId": "fieldlab.qingyu.apple",
+            "key": "apple",
+            "displayName": "果园·胶东红富士",
+            "silver": 4,
+            "currency": "silver",
+            "description": "洗净的苹果，随身带上栈桥。 每份可食用 3 次。"
+          },
+          {
+            "id": "fieldlab.qingyu.egg",
+            "itemId": "fieldlab.qingyu.egg",
+            "key": "egg",
+            "displayName": "海街·茶叶蛋",
+            "silver": 4,
+            "currency": "silver",
+            "description": "小火煨透的带壳鸡蛋。 每份可食用 2 次。"
+          },
+          {
+            "id": "fieldlab.qingyu.cake",
+            "itemId": "fieldlab.qingyu.cake",
+            "key": "cake",
+            "displayName": "海街·玉米饼",
+            "silver": 8,
+            "currency": "silver",
+            "description": "铛上小火煎至金黄，留着午后充饥。"
+          },
+          {
+            "id": "fieldlab.qingyu.tea",
+            "itemId": "fieldlab.qingyu.tea",
+            "key": "tea",
+            "displayName": "乳山·焙香绿茶",
+            "silver": 7,
+            "currency": "silver",
+            "description": "码头现沏的热茶，适合风里钓久了暖一暖。 每份可饮用 3 次。"
+          },
+          {
+            "id": "fieldlab.qingyu.coffee",
+            "itemId": "fieldlab.qingyu.coffee",
+            "key": "coffee",
+            "displayName": "海街·港口咖啡",
+            "silver": 11,
+            "currency": "silver",
+            "description": "天未亮时从小灶窗口带走的一杯热咖啡。 每份可饮用 2 次。"
+          },
+          {
+            "id": "fieldlab.qingyu.cocoa",
+            "itemId": "fieldlab.qingyu.cocoa",
+            "key": "cocoa",
+            "displayName": "海街·热可可",
+            "silver": 9,
+            "currency": "silver",
+            "description": "棕色搪瓷杯里装的热可可，留给夜航归来的人。 每份可饮用 2 次。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.supply",
+      "kind": "shop",
+      "displayName": "潮生绳网行",
+      "properties": {
+        "manufacturer": "潮生绳网行",
+        "nativeStoreId": "fieldlab.qingyu.supply",
+        "waterMapId": "fieldlab.qingyu.island"
+      },
+      "data": {
+        "items": [
+          {
+            "id": "fieldlab.qingyu.pliers",
+            "itemId": "fieldlab.qingyu.pliers",
+            "key": "pliers",
+            "displayName": "潮工·钓鱼钳",
+            "silver": 28,
+            "currency": "silver",
+            "description": "钓具配件整理用的长嘴钳。"
+          },
+          {
+            "id": "fieldlab.qingyu.pot",
+            "itemId": "fieldlab.qingyu.pot",
+            "key": "pot",
+            "displayName": "小灶·炖汤锅",
+            "silver": 34,
+            "currency": "silver",
+            "description": "港边常用的带提梁汤锅。"
+          },
+          {
+            "id": "fieldlab.qingyu.kettle",
+            "itemId": "fieldlab.qingyu.kettle",
+            "key": "kettle",
+            "displayName": "小灶·搪瓷水壶",
+            "silver": 32,
+            "currency": "silver",
+            "description": "出钓可带上的烧水壶。"
+          },
+          {
+            "id": "fieldlab.qingyu.pan",
+            "itemId": "fieldlab.qingyu.pan",
+            "key": "pan",
+            "displayName": "小灶·平底锅",
+            "silver": 33,
+            "currency": "silver",
+            "description": "海边人家煎鱼用的长柄平底锅。"
+          },
+          {
+            "id": "fieldlab.qingyu.sandpaper",
+            "itemId": "fieldlab.qingyu.sandpaper",
+            "key": "sandpaper",
+            "displayName": "潮工·水砂纸",
+            "silver": 4,
+            "currency": "silver",
+            "description": "打磨手工拟饵坯料的细砂纸。"
+          },
+          {
+            "id": "fieldlab.qingyu.paint",
+            "itemId": "fieldlab.qingyu.paint",
+            "key": "paint",
+            "displayName": "潮工·拟饵色漆",
+            "silver": 18,
+            "currency": "silver",
+            "description": "给自制木饵上色。配合轻木条、钢丝和水砂纸，可制作摇滚型拟饵。"
+          },
+          {
+            "id": "fieldlab.qingyu.metal",
+            "itemId": "fieldlab.qingyu.metal",
+            "key": "metal",
+            "displayName": "潮工·黄铜片",
+            "silver": 13,
+            "currency": "silver",
+            "description": "制作金属亮片用的黄铜料。"
+          },
+          {
+            "id": "fieldlab.qingyu.steel",
+            "itemId": "fieldlab.qingyu.steel",
+            "key": "steel",
+            "displayName": "潮工·不锈钢丝",
+            "silver": 6,
+            "currency": "silver",
+            "description": "手工制作拟饵的配料。"
+          },
+          {
+            "id": "fieldlab.qingyu.timber",
+            "itemId": "fieldlab.qingyu.timber",
+            "key": "timber",
+            "displayName": "潮工·轻木坯",
+            "silver": 11,
+            "currency": "silver",
+            "description": "便于打磨成形的木料。"
+          },
+          {
+            "id": "fieldlab.qingyu.wood",
+            "itemId": "fieldlab.qingyu.wood",
+            "key": "wood",
+            "displayName": "岸灶·柴捆",
+            "silver": 5,
+            "currency": "silver",
+            "description": "晒干后用麻绳扎成小捆的木柴。"
+          },
+          {
+            "id": "fieldlab.qingyu.matches",
+            "itemId": "fieldlab.qingyu.matches",
+            "key": "matches",
+            "displayName": "岸灶·火柴",
+            "silver": 3,
+            "currency": "silver",
+            "description": "木杆火柴，装在防潮纸盒里。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.ChartIcon",
+      "kind": "asset",
+      "assetKind": "ItemIcon",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/charticon.asset",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.art.BayFolio",
+      "kind": "asset",
+      "assetKind": "ItemModel",
+      "bundleFile": "assets/qingyu.bundle",
+      "assetPath": "assets/qingyu/bayfolio.prefab",
+      "properties": {
+        "sha256": "bf94f94743b2eb6083782a2350a0ab7a11f117dd4887dd5ca085e9c009269b49",
+        "unityVersion": "2022.3.62f3"
+      }
+    },
+    {
+      "id": "fieldlab.qingyu.paper",
+      "kind": "item",
+      "systemId": "fieldlab.qingyu.paper",
+      "displayName": "威海 · 青屿湾水域图",
+      "templateSystemId": "papermap_komar_01",
+      "itemFamilyKey": "",
+      "brandKey": "admin_komar",
+      "categoryId": 40,
+      "properties": {
+        "slot": "map",
+        "manufacturer": "威海 · 青屿湾管理中心",
+        "description": "标注港口、等深线、车船和服务点。在威海 · 青屿湾按 M 查看。",
+        "shopIcon": "fieldlab.qingyu.art.ChartIcon",
+        "inventoryIcon": "fieldlab.qingyu.art.ChartIcon",
+        "previewModel": "fieldlab.qingyu.art.BayFolio",
+        "previewSource": "standalone"
+      },
+      "configFields": {
+        "dlmaaeecbci": "1",
+        "dhaenhabecc": "level_qingyu_bay"
+      },
+      "serverAttributes": {
+        "dlmaaeecbci": 1,
+        "dhaenhabecc": "level_qingyu_bay"
+      },
+      "assetIds": [
+        "fieldlab.qingyu.art.ChartIcon",
+        "fieldlab.qingyu.art.BayFolio"
+      ]
+    },
+    {
+      "id": "fieldlab.qingyu.office",
+      "kind": "shop",
+      "displayName": "威海 · 青屿湾管理中心",
+      "properties": {
+        "manufacturer": "威海 · 青屿湾管理中心",
+        "nativeStoreId": "fieldlab.qingyu.office",
+        "waterMapId": "fieldlab.qingyu.island"
+      },
+      "data": {
+        "items": [
+          {
+            "id": "fieldlab.qingyu.paper",
+            "itemId": "fieldlab.qingyu.paper",
+            "key": "paper",
+            "displayName": "威海 · 青屿湾水域图",
+            "silver": 500,
+            "currency": "silver",
+            "description": "标注港口、等深线、车船和服务点。在威海 · 青屿湾按 M 查看。"
+          }
+        ]
+      }
+    }
+  ]
+}

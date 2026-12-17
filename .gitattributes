@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+# These snapshots are byte-for-byte outputs of pack.py, including the line endings.
+/mod.json -text diff whitespace=cr-at-eol
+/content/*.json -text diff whitespace=cr-at-eol
+/authoring/bake.json -text diff whitespace=cr-at-eol

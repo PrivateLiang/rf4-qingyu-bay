@@ -1,0 +1,666 @@
+{
+  "spawn": {
+    "position": [
+      436,
+      0.71,
+      399
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "waterRects": [
+    {
+      "x": 436,
+      "z": 392,
+      "sx": 608,
+      "sz": 608
+    }
+  ],
+  "waterRuntime": {
+    "version": 1,
+    "dryRects": [
+      {
+        "x": 436,
+        "z": 374,
+        "sx": 6,
+        "sz": 11
+      },
+      {
+        "x": 436,
+        "z": 384,
+        "sx": 48,
+        "sz": 9
+      },
+      {
+        "x": 436,
+        "z": 391.5,
+        "sx": 48,
+        "sz": 6
+      },
+      {
+        "x": 436,
+        "z": 396.55,
+        "sx": 4.5,
+        "sz": 4.1
+      },
+      {
+        "x": 436,
+        "z": 400,
+        "sx": 12,
+        "sz": 2.8
+      },
+      {
+        "x": 445,
+        "z": 398.25,
+        "sx": 2.5,
+        "sz": 7.5
+      },
+      {
+        "x": 208,
+        "z": 475,
+        "sx": 5,
+        "sz": 22
+      },
+      {
+        "x": 540,
+        "z": 415,
+        "sx": 4,
+        "sz": 38
+      }
+    ],
+    "islands": [
+      {
+        "x": 281,
+        "z": 551,
+        "radius": 19
+      },
+      {
+        "x": 305,
+        "z": 562,
+        "radius": 4
+      },
+      {
+        "x": 259,
+        "z": 524,
+        "radius": 3
+      },
+      {
+        "x": 578,
+        "z": 573,
+        "radius": 27
+      },
+      {
+        "x": 560,
+        "z": 555,
+        "radius": 8
+      },
+      {
+        "x": 610,
+        "z": 559,
+        "radius": 6
+      },
+      {
+        "x": 351,
+        "z": 647,
+        "radius": 7
+      },
+      {
+        "x": 448,
+        "z": 507,
+        "radius": 6
+      },
+      {
+        "x": 463,
+        "z": 501,
+        "radius": 3
+      },
+      {
+        "x": 676,
+        "z": 622,
+        "radius": 12
+      }
+    ],
+    "transport": {
+      "version": 1,
+      "vehicles": [
+        {
+          "node": "ATV",
+          "name": "海巡四轮摩托",
+          "kind": "atv",
+          "x": 441,
+          "z": 359,
+          "yaw": 90
+        },
+        {
+          "node": "Launch",
+          "name": "青屿号",
+          "kind": "skiff",
+          "x": 447.7,
+          "z": 399,
+          "yaw": 0
+        }
+      ]
+    },
+    "zones": [
+      {
+        "id": "pine",
+        "title": "松林角",
+        "x": 216.5,
+        "z": 306,
+        "sx": 169,
+        "sz": 436,
+        "depthM": 4.9,
+        "weights": {
+          "qy_rock": 1,
+          "qy_green": 1.5,
+          "qy_black": 1.8,
+          "qy_mullet": 1,
+          "qy_drum": 1,
+          "qy_yellow": 1,
+          "qy_herring": 1,
+          "qy_stone": 1.9,
+          "qy_marble": 2.8,
+          "qy_flathead": 1,
+          "qy_conger": 1,
+          "sea_kambala": 2,
+          "sardina_p": 1,
+          "zoarces_v": 2
+        }
+      },
+      {
+        "id": "beach",
+        "title": "月牙沙滩",
+        "x": 346,
+        "z": 267.5,
+        "sx": 90,
+        "sz": 359,
+        "depthM": 3.8,
+        "weights": {
+          "qy_green": 1,
+          "qy_bass": 1,
+          "qy_black": 1,
+          "qy_mullet": 3,
+          "qy_drum": 2.4,
+          "qy_croaker": 3,
+          "qy_yellow": 2.5,
+          "qy_herring": 1,
+          "qy_stone": 1,
+          "qy_marble": 2,
+          "qy_flathead": 1,
+          "turbot": 1,
+          "sea_kambala": 2,
+          "sardina_p": 1
+        }
+      },
+      {
+        "id": "pier",
+        "title": "青屿港",
+        "x": 442.5,
+        "z": 264.5,
+        "sx": 103,
+        "sz": 353,
+        "depthM": 4.65,
+        "weights": {
+          "qy_rock": 2.8,
+          "qy_green": 2.5,
+          "qy_bass": 1.8,
+          "qy_black": 1.2,
+          "qy_mullet": 2,
+          "qy_drum": 1,
+          "qy_croaker": 1,
+          "qy_yellow": 1.7,
+          "qy_chub": 1,
+          "qy_herring": 1,
+          "qy_stone": 1,
+          "qy_marble": 1,
+          "qy_flathead": 1,
+          "qy_conger": 1,
+          "sea_kambala": 1,
+          "makrel": 1,
+          "sardina_p": 1,
+          "zoarces_v": 1
+        }
+      },
+      {
+        "id": "clam",
+        "title": "蛤蜊湾",
+        "x": 543,
+        "z": 273.5,
+        "sx": 98,
+        "sz": 371,
+        "depthM": 5.6,
+        "weights": {
+          "qy_rock": 1,
+          "qy_green": 2,
+          "qy_bass": 1,
+          "qy_red": 1,
+          "qy_black": 2.7,
+          "qy_mullet": 1,
+          "qy_drum": 1,
+          "qy_croaker": 1,
+          "qy_yellow": 1,
+          "qy_herring": 1,
+          "qy_olive": 1.6,
+          "qy_stone": 2,
+          "qy_marble": 1,
+          "qy_flathead": 2.3,
+          "qy_conger": 1,
+          "turbot": 1,
+          "sardina_p": 1,
+          "zoarces_v": 1
+        }
+      },
+      {
+        "id": "wall",
+        "title": "石门崖",
+        "x": 666,
+        "z": 302,
+        "sx": 148,
+        "sz": 428,
+        "depthM": 8,
+        "weights": {
+          "qy_rock": 2.3,
+          "qy_green": 1.6,
+          "qy_bass": 1,
+          "qy_red": 2,
+          "qy_black": 1,
+          "qy_spanish": 1,
+          "qy_chub": 1,
+          "qy_olive": 2,
+          "qy_gurnard": 1,
+          "qy_conger": 2.7,
+          "turbot": 1,
+          "katran": 1,
+          "c_squid": 1,
+          "s_saurus": 1,
+          "zoarces_v": 1
+        }
+      },
+      {
+        "id": "wreef",
+        "title": "双礁门",
+        "x": 216.5,
+        "z": 558,
+        "sx": 169,
+        "sz": 68,
+        "depthM": 13,
+        "weights": {
+          "qy_rock": 1,
+          "qy_green": 1,
+          "qy_bass": 1,
+          "qy_red": 2.8,
+          "qy_spanish": 1,
+          "qy_chub": 1,
+          "qy_olive": 1.6,
+          "qy_stone": 1,
+          "qy_gurnard": 1,
+          "qy_conger": 1.6,
+          "turbot": 2,
+          "katran": 1,
+          "sea_kambala": 1,
+          "c_squid": 1,
+          "makrel": 1,
+          "s_saurus": 1
+        }
+      },
+      {
+        "id": "kelp",
+        "title": "海带排",
+        "x": 346,
+        "z": 519.5,
+        "sx": 90,
+        "sz": 145,
+        "depthM": 9.5,
+        "weights": {
+          "qy_rock": 1,
+          "qy_bass": 1.6,
+          "qy_drum": 1,
+          "qy_croaker": 1,
+          "qy_yellow": 1,
+          "qy_spanish": 1,
+          "qy_chub": 2.3,
+          "qy_herring": 2.7,
+          "qy_marble": 1,
+          "qy_gurnard": 1,
+          "qy_flathead": 1,
+          "qy_conger": 1,
+          "sea_kambala": 1,
+          "c_squid": 1,
+          "makrel": 2,
+          "sardina_p": 2,
+          "s_saurus": 1
+        }
+      },
+      {
+        "id": "channel",
+        "title": "北航道",
+        "x": 442.5,
+        "z": 516.5,
+        "sx": 103,
+        "sz": 151,
+        "depthM": 13,
+        "weights": {
+          "qy_rock": 1,
+          "qy_bass": 2.6,
+          "qy_red": 1,
+          "qy_yellow": 1,
+          "qy_spanish": 1.5,
+          "qy_chub": 1.9,
+          "qy_herring": 1,
+          "qy_olive": 1,
+          "qy_gurnard": 1,
+          "qy_flathead": 1,
+          "qy_conger": 1,
+          "turbot": 1,
+          "katran": 1,
+          "c_squid": 1,
+          "makrel": 2,
+          "sardina_p": 1,
+          "s_saurus": 1
+        }
+      },
+      {
+        "id": "island",
+        "title": "青屿南坡",
+        "x": 543,
+        "z": 525.5,
+        "sx": 98,
+        "sz": 133,
+        "depthM": 15,
+        "weights": {
+          "qy_rock": 1,
+          "qy_bass": 1,
+          "qy_red": 3,
+          "qy_black": 1,
+          "qy_spanish": 1,
+          "qy_chub": 1,
+          "qy_herring": 1,
+          "qy_olive": 2,
+          "qy_stone": 1,
+          "qy_gurnard": 2.5,
+          "qy_conger": 1,
+          "turbot": 1,
+          "katran": 1,
+          "sea_kambala": 1,
+          "c_squid": 2,
+          "makrel": 1,
+          "s_saurus": 1
+        }
+      },
+      {
+        "id": "shelf",
+        "title": "东碛",
+        "x": 666,
+        "z": 554,
+        "sx": 148,
+        "sz": 76,
+        "depthM": 17,
+        "weights": {
+          "qy_rock": 1,
+          "qy_bass": 1,
+          "qy_red": 1,
+          "qy_spanish": 1,
+          "qy_chub": 1,
+          "qy_olive": 1,
+          "qy_stone": 1,
+          "qy_marble": 1,
+          "qy_gurnard": 1,
+          "qy_flathead": 1,
+          "qy_conger": 2,
+          "turbot": 1,
+          "katran": 2,
+          "sea_kambala": 1,
+          "c_squid": 1,
+          "makrel": 1,
+          "s_saurus": 1
+        }
+      },
+      {
+        "id": "farwest",
+        "title": "西外滩",
+        "x": 243.5,
+        "z": 644,
+        "sx": 223,
+        "sz": 104,
+        "depthM": 19,
+        "weights": {
+          "qy_red": 1,
+          "qy_spanish": 1,
+          "qy_chub": 1,
+          "qy_herring": 1,
+          "qy_olive": 2,
+          "qy_stone": 1,
+          "qy_gurnard": 1,
+          "qy_conger": 1,
+          "turbot": 2,
+          "katran": 1,
+          "sea_kambala": 1,
+          "c_squid": 1,
+          "makrel": 1,
+          "sardina_p": 1,
+          "s_saurus": 1
+        }
+      },
+      {
+        "id": "trench",
+        "title": "鲅鱼沟",
+        "x": 454.5,
+        "z": 644,
+        "sx": 199,
+        "sz": 104,
+        "depthM": 24,
+        "weights": {
+          "qy_red": 1,
+          "qy_spanish": 4,
+          "qy_chub": 1,
+          "qy_olive": 1,
+          "qy_gurnard": 1,
+          "qy_conger": 1,
+          "turbot": 1,
+          "katran": 2,
+          "c_squid": 1,
+          "makrel": 2,
+          "s_saurus": 3
+        }
+      },
+      {
+        "id": "blue",
+        "title": "东外海",
+        "x": 647,
+        "z": 644,
+        "sx": 186,
+        "sz": 104,
+        "depthM": 21,
+        "weights": {
+          "qy_rock": 1,
+          "qy_red": 2,
+          "qy_spanish": 1,
+          "qy_chub": 1,
+          "qy_herring": 1,
+          "qy_olive": 1,
+          "qy_stone": 1,
+          "qy_gurnard": 2,
+          "qy_conger": 1,
+          "turbot": 1,
+          "katran": 1,
+          "c_squid": 2,
+          "makrel": 1,
+          "sardina_p": 1,
+          "s_saurus": 1
+        }
+      }
+    ]
+  },
+  "pointsOfInterest": [
+    {
+      "id": "landing",
+      "kind": "dock",
+      "displayName": "青屿港北栈桥",
+      "position": [
+        436,
+        0.71,
+        399
+      ]
+    },
+    {
+      "id": "west",
+      "kind": "dock",
+      "displayName": "西堤",
+      "position": [
+        417.4,
+        0.71,
+        392.4
+      ]
+    },
+    {
+      "id": "east",
+      "kind": "dock",
+      "displayName": "东堤",
+      "position": [
+        452,
+        0.71,
+        392.4
+      ]
+    },
+    {
+      "id": "outfit",
+      "kind": "shop",
+      "displayName": "青屿渔具社",
+      "position": [
+        429.3,
+        0.71,
+        388.51
+      ],
+      "interaction": "fishing",
+      "frontage": {
+        "colour": 3429445,
+        "subtitle": "TACKLE   &   BAIT",
+        "facet": "Angler",
+        "thatch": false
+      },
+      "shelf": "shop"
+    },
+    {
+      "id": "market",
+      "kind": "market",
+      "displayName": "青屿鱼市",
+      "position": [
+        442.7,
+        0.71,
+        388.51
+      ],
+      "interaction": "fishmarket",
+      "frontage": {
+        "colour": 9256749,
+        "subtitle": "FISH   MARKET",
+        "facet": "Market",
+        "thatch": false
+      }
+    },
+    {
+      "id": "office",
+      "kind": "shop",
+      "displayName": "青屿湾管理中心",
+      "position": [
+        422.39,
+        0.71,
+        388.51
+      ],
+      "interaction": "administration",
+      "frontage": {
+        "colour": 2315876,
+        "subtitle": "QINGYU   ·   MARINA",
+        "facet": "Office",
+        "thatch": true
+      },
+      "shelf": "office"
+    },
+    {
+      "id": "berth",
+      "kind": "dock",
+      "displayName": "小艇停泊位",
+      "position": [
+        445,
+        0.71,
+        398.7
+      ]
+    },
+    {
+      "id": "point",
+      "kind": "dock",
+      "displayName": "松林渔排",
+      "position": [
+        208,
+        0.71,
+        484
+      ]
+    },
+    {
+      "id": "cliff",
+      "kind": "dock",
+      "displayName": "蛤蜊湾钓台",
+      "position": [
+        540,
+        0.71,
+        433
+      ]
+    },
+    {
+      "id": "netloft",
+      "kind": "shop",
+      "displayName": "潮生绳网行",
+      "position": [
+        415.65,
+        0.71,
+        388.51
+      ],
+      "interaction": "tools",
+      "frontage": {
+        "colour": 2315627,
+        "subtitle": "CORDAGE   &   TOOLS",
+        "facet": "Rigger",
+        "thatch": false
+      },
+      "shelf": "supply"
+    },
+    {
+      "id": "galley",
+      "kind": "shop",
+      "displayName": "海街小灶",
+      "position": [
+        449.52,
+        0.71,
+        388.51
+      ],
+      "interaction": "food",
+      "frontage": {
+        "colour": 10246440,
+        "subtitle": "FISHERMAN'S   GALLEY",
+        "facet": "Baker",
+        "thatch": true
+      },
+      "shelf": "kitchen"
+    },
+    {
+      "id": "boatyard",
+      "kind": "workshop",
+      "displayName": "海堤维修铺",
+      "position": [
+        456.29,
+        0.71,
+        388.51
+      ],
+      "interaction": "repair",
+      "frontage": {
+        "colour": 3426659,
+        "subtitle": "ROD   &   REEL   REPAIR",
+        "facet": "Mechanic",
+        "thatch": false
+      }
+    }
+  ]
+}
