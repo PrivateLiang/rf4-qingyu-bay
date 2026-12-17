@@ -2,6 +2,8 @@
 
 [地图首页](../README.md) · [安装与版本](INSTALL.md) · [本版 OFCM 水域约定](https://github.com/OpenFisherCommunity/OFCM/blob/e1e706263caa40eddc878bf2f0e8061f48f6c7af/docs/INDEPENDENT_WATERS.md)
 
+> 商用本工程、修改版或其中的原创代码、数据和美术素材，须事先取得作者明确的书面同意。详见[使用许可与授权申请](../LICENSE.md)。
+
 **只想玩？** [下载运行包](https://github.com/PrivateLiang/rf4-qingyu-bay/releases/download/v0.7.0/fieldlab.qingyu-0.7.0.zip)，用 Hub 导入即可。下面的步骤供读代码、改数据或重新烘焙的人使用。
 
 青屿湾是虚构的胶东海湾。港区以石墙草顶的海草房、红白灯塔和栈桥为地标。场景、海图、水深和钓区使用同一份坐标定义。`level_qingyu_bay` 同时是选图目的地和服务端水域标识；角色位置、天气与渔获地点都归本图。

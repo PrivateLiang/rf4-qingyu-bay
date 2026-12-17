@@ -2,6 +2,8 @@
 
 [**下载地图 0.7.0 · ZIP（230 MiB）**](https://github.com/PrivateLiang/rf4-qingyu-bay/releases/download/v0.7.0/fieldlab.qingyu-0.7.0.zip)　·　[在线读钓场手记](docs/GUIDE.md)　·　[下载交互图鉴 · HTML（57 MiB）](https://github.com/PrivateLiang/rf4-qingyu-bay/releases/download/v0.7.0/Qingyu-Bay-Field-Guide-0.7.0.html)　·　[作者工程](docs/AUTHORING.md)
 
+> 个人可免费游玩，也可出于非商业目的学习和本地修改。**商业使用须事先取得作者明确的书面同意。** [使用许可与授权申请](LICENSE.md)
+
 ![青屿港的海草房、红白灯塔和小艇泊位](docs/images/Qingyu.png)
 
 在胶东半岛东端的虚构海湾，从北栈桥向外抛一枚亮片，或沿松林下的海滨路去西边的渔排。想试试深水，就在东泊位登上「青屿号」，穿过礁石驶向鲅鱼沟。
